@@ -22,6 +22,9 @@ if __name__ == "__main__":
         tokenizer = AutoTokenizer.from_pretrained(model_name)
         if tokenizer.pad_token is None:
             tokenizer.pad_token = tokenizer.eos_token
+        # The model's final logits and negative token positions must refer to
+        # actual prompt tokens, not right-padding tokens.
+        tokenizer.padding_side = "left"
             
         model = AutoModelForCausalLM.from_pretrained(
             model_name, torch_dtype=config.dtype, device_map="auto"
@@ -33,6 +36,13 @@ if __name__ == "__main__":
         start_layer = int(num_layers * 0.25)
         end_layer = int(num_layers * 0.75)
         layers_to_sweep = list(range(start_layer, end_layer))
+        max_layers = config.max_layers_to_sweep
+        if max_layers is not None:
+            if max_layers < 1:
+                raise ValueError("max_layers_to_sweep must be positive or None")
+            count = min(max_layers, len(layers_to_sweep))
+            start = (len(layers_to_sweep) - count) // 2
+            layers_to_sweep = layers_to_sweep[start:start + count]
         
         # 3. Setup Data
         train_dataset = DASDataset("train.csv", tokenizer)
@@ -50,17 +60,20 @@ if __name__ == "__main__":
                 intervenable = build_intervenable(model, config, layer, pos, config.low_rank_dimension)
                 
                 # Train
-                intervenable = train_das(intervenable, train_loader, config, layer, pos, tokenizer)
+                intervenable, train_first_token_iia = train_das(
+                    intervenable, train_loader, config, layer, pos, tokenizer
+                )
+                print(f"Train first-token IIA: {train_first_token_iia:.4f}")
                 
                 # Evaluate
-                test_iia = evaluate_iia(intervenable, test_loader, config, pos)
-                print(f"Test IIA: {test_iia:.4f}")
+                test_iia = evaluate_iia(intervenable, test_loader, config, pos, tokenizer)
+                print(f"Test first-token IIA: {test_iia:.4f}")
                 
                 results.append({
                     "model": model_name,
                     "layer": layer, 
                     "pos": pos, 
-                    "test_iia": test_iia
+                    "test_first_token_iia": test_iia
                 })
                 
                 # Clean up memory for next iteration

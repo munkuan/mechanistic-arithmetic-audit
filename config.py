@@ -7,7 +7,7 @@ class Config:
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen3-1.7B",
-        "Qwen/Qwen3-4B-Instuct-2507"
+        "Qwen/Qwen3-4B-Instruct-2507"
     ]
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
@@ -19,6 +19,9 @@ class Config:
     low_rank_dimension = 1          
     learning_rate = 1e-2
     batch_size = 16
+    # None sweeps all layers in the middle half. Set a positive integer for a
+    # smaller smoke run (the selected layers are centered in that window).
+    max_layers_to_sweep = None
     num_warmup_steps = 100
     num_train_steps = 1000
     temperature_start = 50.0

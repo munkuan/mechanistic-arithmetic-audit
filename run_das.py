@@ -18,19 +18,26 @@ class DASDataset(Dataset):
     def __init__(self, data_file, tokenizer):
         self.data = pd.read_csv(data_file)
         self.tokenizer = tokenizer
+        # Causal-LM logits at the final position and positions -1/-2/-3 should
+        # correspond to prompt tokens for every example in the batch.
+        self.tokenizer.padding_side = "left"
 
     def __len__(self):
         return len(self.data)
 
     def __getitem__(self, idx):
         max_length = 128
-        base_prompt = self.data.iloc[idx]["Base prompt"]
-        source_prompt = self.data.iloc[idx]["Source prompt"]
+        # Give the model an explicit answer slot. This also makes the numeric
+        # next-token labels refer to the text immediately following a cue.
+        base_prompt = str(self.data.iloc[idx]["Base prompt"]).rstrip() + "\nAnswer:"
+        source_prompt = str(self.data.iloc[idx]["Source prompt"]).rstrip() + "\nAnswer:"
 
         base_encoding = self.tokenizer(base_prompt, return_tensors="pt", padding="max_length", truncation=True, max_length=max_length)
         source_encoding = self.tokenizer(source_prompt, return_tensors="pt", padding="max_length", truncation=True, max_length=max_length)
 
-        expected_output_str = str(self.data.iloc[idx]["Expected Output After Carry"])
+        # Include the leading space that follows the "Answer:" cue in the
+        # actual continuation text. Tokenize this as the first answer piece.
+        expected_output_str = " " + str(self.data.iloc[idx]["Expected Output After Carry"])
         expected_token_ids = self.tokenizer(expected_output_str, return_tensors="pt", add_special_tokens=False)["input_ids"].squeeze(0)
 
         return {
@@ -83,8 +90,8 @@ def train_das(intervenable, train_loader, config, layer, token_position, tokeniz
     optimizer = torch.optim.Adam(params, lr=config.learning_rate)
     scheduler = get_linear_schedule_with_warmup(
         optimizer,
-        num_warmup_steps=config.num_warmup_steps,
-        num_training_steps=len(train_loader) * config.num_train_steps
+        num_warmup_steps=min(config.num_warmup_steps, config.num_train_steps),
+        num_training_steps=config.num_train_steps
     )
     criterion = nn.CrossEntropyLoss()
     temp_scheduler = torch.linspace(
@@ -115,7 +122,8 @@ def train_das(intervenable, train_loader, config, layer, token_position, tokeniz
             _, counterfactual_outputs = intervenable(
                 {"input_ids": base_input_ids, "attention_mask": base_attention_mask},
                 [{"input_ids": source_input_ids, "attention_mask": source_attention_mask}],
-                {"sources->base": ([[[abs_pos]]], [[[abs_pos]]])},
+                # Scalar positions are expanded by pyvene across the batch.
+                {"sources->base": abs_pos},
             )
 
             logits = counterfactual_outputs.logits[:, -1, :]
@@ -132,6 +140,9 @@ def train_das(intervenable, train_loader, config, layer, token_position, tokeniz
             global_step += 1
             
             if global_step % 200 == 0:
-                print(f"  Step {global_step}: loss={loss.item():.4f}, IIA={total_correct/total_count:.4f}")
+                print(
+                    f"  Step {global_step}: loss={loss.item():.4f}, "
+                    f"train first-token IIA={total_correct/total_count:.4f}"
+                )
 
     return intervenable, total_correct / total_count
