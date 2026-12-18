@@ -19,13 +19,15 @@ class Config:
     low_rank_dimension = 1          
     learning_rate = 1e-2
     batch_size = 16
-    # None sweeps all layers in the middle half. Set a positive integer for a
-    # smaller smoke run (the selected layers are centered in that window).
+    # None searches all layers in the middle half. A positive integer restricts
+    # the search to a centered subset of that window.
     max_layers_to_sweep = None
+    validation_fraction = 0.2
     num_warmup_steps = 100
     num_train_steps = 1000
     temperature_start = 50.0
     temperature_end = 0.1
+    full_answer_max_new_tokens = 8
 
     # Data
     data_file = "data_pairs.csv"

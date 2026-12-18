@@ -1,0 +1,2 @@
+model,high_level_model,layer,pos,train_iia,train_iia_correct,train_baseline_base_exact_accuracy,train_intervened_counterfactual_exact_accuracy,train_intervened_counterfactual_correct,train_examples,validation_iia,validation_iia_correct,validation_intervened_counterfactual_exact_accuracy,validation_intervened_counterfactual_correct,validation_examples
+Qwen/Qwen2.5-0.5B-Instruct,A_carry,6,-1,0.0,0,0.0,0.0,0,800,0.0,0,0.0,0,200

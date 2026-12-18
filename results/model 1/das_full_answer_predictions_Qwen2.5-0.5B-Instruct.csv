@@ -1,0 +1,415 @@
+model,layer,pos,example_index,base_prompt,source_prompt,expected_answer,generated_text,predicted_answer,exact_match,baseline_expected_answer,baseline_generated_text,baseline_predicted_answer,baseline_exact_match
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,0,What is 93 + 93?,What is 99 + 82?,196,93 + 93 =,93,False,186,93 + 93 =,93,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,1,What is 47 + 81?,What is 64 + 29?,138,47 + 81 =,47,False,128,47 + 81 =,47,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,2,What is 27 + 50?,What is 45 + 78?,87,"77
+77Human",77,False,77,"77
+77Human",77,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,3,What is 12 + 86?,What is 49 + 62?,108,"98
+Solution: 1",98,False,98,"98
+12 +",98,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,4,What is 65 + 12?,What is 38 + 83?,87,"77
+
+Therefore, the answer",77,False,77,"77
+77Human",77,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,5,What is 46 + 41?,What is 99 + 92?,97,87.0000,87,False,87,87.0000,87,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,6,What is 65 + 30?,What is 45 + 26?,105,95.0.Human,95,False,95,95.0000,95,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,7,What is 10 + 28?,What is 88 + 26?,48,"38
+Question: What is",38,False,38,"38
+10 +",38,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,8,What is 76 + 91?,What is 99 + 92?,177,76 + 91 =,76,False,167,76 + 91 =,76,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,9,What is 70 + 36?,What is 95 + 17?,116,106.0.,106,False,106,"106
+Solution:",106,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,10,What is 11 + 47?,What is 27 + 94?,68,"58
+Question: What is",58,False,58,"58
+11 +",58,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,11,What is 15 + 52?,What is 85 + 88?,77,67.0Human:,67,False,67,"67
+Solution: 1",67,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,12,What is 30 + 52?,What is 39 + 58?,92,82.0000,82,False,82,"82
+Solution: 3",82,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,13,What is 41 + 86?,What is 36 + 48?,137,41 + 86 =,41,False,127,41 + 86 =,41,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,14,What is 95 + 62?,What is 39 + 83?,167,95 + 62 =,95,False,157,95 + 62 =,95,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,15,What is 82 + 52?,What is 85 + 18?,144,134.000,134,False,134,82 + 52 =,82,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,16,What is 61 + 81?,What is 12 + 19?,152,61 + 81 =,61,False,142,61 + 81 =,61,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,17,What is 34 + 51?,What is 33 + 27?,95,85.0000,85,False,85,"85
+Solution: 3",85,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,18,What is 11 + 33?,What is 99 + 82?,54,"44
+44Human",44,False,44,"44
+44Human",44,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,19,What is 10 + 93?,What is 73 + 27?,113,1093.00,1093,False,103,10 + 93 =,10,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,20,What is 11 + 24?,What is 63 + 99?,45,"35
+Solution: 1",35,False,35,"35
+Question: What is",35,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,21,What is 80 + 61?,What is 59 + 61?,151,80 + 61 =,80,False,141,80 + 61 =,80,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,22,What is 84 + 92?,What is 39 + 44?,186,84 + 92 =,84,False,176,84 + 92 =,84,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,23,What is 24 + 83?,What is 29 + 96?,117,107.000,107,False,107,107.000,107,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,24,What is 52 + 37?,What is 36 + 48?,99,89.0000,89,False,89,"89
+Solution: 5",89,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,25,What is 44 + 21?,What is 39 + 58?,75,"65
+
+The sum of",65,False,65,"65
+65Human",65,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,26,What is 11 + 67?,What is 74 + 48?,88,11 + 67 =,11,False,78,11 + 67 =,11,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,27,What is 12 + 91?,What is 28 + 14?,113,203.000,203,False,103,"103
+Solution:",103,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,28,What is 83 + 53?,What is 57 + 76?,146,83 + 53 =,83,False,136,83 + 53 =,83,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,29,What is 40 + 10?,What is 27 + 93?,60,"50
+Question: What is",50,False,50,"50
+Question: What is",50,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,30,What is 71 + 46?,What is 48 + 48?,127,"117
+Solution:",117,False,117,71 + 46 =,71,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,31,What is 35 + 73?,What is 68 + 29?,118,35 + 73 =,35,False,108,35 + 73 =,35,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,32,What is 10 + 24?,What is 49 + 69?,44,"34
+Solution: 1",34,False,34,"34
+Question: What is",34,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,33,What is 61 + 85?,What is 47 + 94?,156,61 + 85 =,61,False,146,61 + 85 =,61,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,34,What is 31 + 95?,What is 16 + 97?,136,"126
+Solution:",126,False,126,31 + 95 =,31,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,35,What is 62 + 24?,What is 55 + 66?,96,"86
+Solution: 6",86,False,86,"86
+Solution: 6",86,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,36,What is 74 + 62?,What is 56 + 77?,146,136.0Human,136,False,136,74 + 62 =,74,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,37,What is 64 + 21?,What is 44 + 96?,95,85.0000,85,False,85,"85
+Solution: 6",85,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,38,What is 50 + 40?,What is 69 + 74?,100,"90
+Question: What is",90,False,90,"90
+Question: What is",90,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,39,What is 84 + 45?,What is 86 + 87?,139,129.0.,129,False,129,84 + 45 =,84,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,40,What is 93 + 41?,What is 78 + 86?,144,134.0Human,134,False,134,93 + 41 =,93,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,41,What is 10 + 12?,What is 59 + 56?,32,"22
+10 +",22,False,22,"22
+10 +",22,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,42,What is 46 + 70?,What is 47 + 45?,126,"116
+
+The sum of",116,False,116,46 + 70 =,46,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,43,What is 21 + 37?,What is 15 + 75?,68,58.0000,58,False,58,58.0000,58,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,44,What is 15 + 23?,What is 66 + 66?,48,38.0000,38,False,38,"38
+Solution: 1",38,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,45,What is 63 + 25?,What is 25 + 47?,98,"88
+Solution: 6",88,False,88,63 + 25 =,63,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,46,What is 52 + 37?,What is 65 + 87?,99,89.0000,89,False,89,"89
+Solution: 5",89,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,47,What is 20 + 79?,What is 79 + 26?,109,99.0.Human,99,False,99,"99
+Solution: 2",99,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,48,What is 93 + 43?,What is 65 + 76?,146,136.Human:,136,False,136,93 + 43 =,93,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,49,What is 44 + 64?,What is 77 + 57?,118,"108
+44 +",108,False,108,"108
+Solution:",108,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,50,What is 37 + 70?,What is 27 + 24?,117,107.000,107,False,107,107.000,107,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,51,What is 94 + 63?,What is 28 + 97?,167,157.000,157,False,157,94 + 63 =,94,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,52,What is 11 + 62?,What is 96 + 66?,83,73.0000,73,False,73,"73
+Question: What is",73,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,53,What is 26 + 50?,What is 42 + 19?,86,"76
+76Human",76,False,76,"76
+76Human",76,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,54,What is 50 + 89?,What is 56 + 95?,149,"139
+Question: What",139,False,139,"139
+Question: What",139,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,55,What is 90 + 48?,What is 19 + 93?,148,"138
+Solution:",138,False,138,"138
+Solution:",138,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,56,What is 61 + 90?,What is 64 + 16?,161,151.000,151,False,151,"151
+Solution:",151,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,57,What is 57 + 11?,What is 26 + 18?,78,68.0000,68,False,68,"68
+Solution: 5",68,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,58,What is 10 + 21?,What is 89 + 79?,41,"31
+Solution: 1",31,False,31,"31
+Solution: 1",31,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,59,What is 46 + 53?,What is 55 + 75?,109,46 + 53 =,46,False,99,46 + 53 =,46,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,60,What is 40 + 81?,What is 86 + 64?,131,40 + 81 =,40,False,121,40 + 81 =,40,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,61,What is 92 + 72?,What is 39 + 94?,174,92 + 72 =,92,False,164,92 + 72 =,92,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,62,What is 50 + 88?,What is 66 + 27?,148,"138
+Solution:",138,False,138,"138
+Solution:",138,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,63,What is 90 + 90?,What is 49 + 22?,190,"180
+Question: What",180,False,180,"180
+Question: What",180,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,64,What is 34 + 83?,What is 87 + 85?,127,34 + 83 =,34,False,117,34 + 83 =,34,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,65,What is 16 + 42?,What is 66 + 28?,68,"58
+16 +",58,False,58,"58
+16 +",58,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,66,What is 36 + 82?,What is 38 + 62?,128,36 + 82 =,36,False,118,36 + 82 =,36,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,67,What is 74 + 53?,What is 68 + 43?,137,74 + 53 =,74,False,127,74 + 53 =,74,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,68,What is 41 + 76?,What is 89 + 98?,127,"117
+Solution:",117,False,117,41 + 76 =,41,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,69,What is 80 + 98?,What is 78 + 83?,188,80 + 98 =,80,False,178,"178
+Solution:",178,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,70,What is 54 + 25?,What is 86 + 69?,89,"79
+Solution: 5",79,False,79,54 + 25 =,54,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,71,What is 90 + 31?,What is 13 + 18?,131,121.000,121,False,121,90 + 31 =,90,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,72,What is 90 + 25?,What is 35 + 59?,125,"115
+Solution:",115,False,115,"115
+Question: What",115,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,73,What is 42 + 63?,What is 57 + 84?,115,105.000,105,False,105,"105
+Solution:",105,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,74,What is 53 + 40?,What is 38 + 73?,103,"93
+Solution: 5",93,False,93,"93
+Solution: 5",93,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,75,What is 83 + 83?,What is 19 + 59?,176,"166
+Solution:",166,False,166,83 + 83 =,83,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,76,What is 25 + 73?,What is 58 + 59?,108,"108
+Solution:",108,True,98,"108
+Solution:",108,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,77,What is 50 + 67?,What is 77 + 89?,127,"117
+Solution:",117,False,117,"117
+Solution:",117,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,78,What is 53 + 21?,What is 36 + 85?,84,"74.0
+
+The sum",74,False,74,"74
+Solution: 5",74,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,79,What is 14 + 43?,What is 86 + 36?,67,57.0000,57,False,57,"57
+14 +",57,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,80,What is 32 + 87?,What is 58 + 63?,129,32 + 87 =,32,False,119,32 + 87 =,32,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,81,What is 34 + 25?,What is 78 + 74?,69,"59
+Solution: 3",59,False,59,"59
+Solution: 3",59,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,82,What is 86 + 92?,What is 29 + 48?,188,86 + 92 =,86,False,178,86 + 92 =,86,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,83,What is 50 + 78?,What is 25 + 36?,138,"128
+Solution:",128,False,128,50 + 78 =,50,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,84,What is 51 + 41?,What is 59 + 94?,102,92.0000,92,False,92,"92
+Solution: 5",92,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,85,What is 53 + 33?,What is 18 + 59?,96,"86
+Solution: 5",86,False,86,"86
+Solution: 5",86,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,86,What is 82 + 93?,What is 36 + 76?,185,82 + 93 =,82,False,175,82 + 93 =,82,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,87,What is 95 + 32?,What is 88 + 56?,137,127.0.,127,False,127,95 + 32 =,95,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,88,What is 17 + 42?,What is 57 + 68?,69,59.0000,59,False,59,"59
+Solution: 1",59,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,89,What is 51 + 81?,What is 57 + 45?,142,132.000,132,False,132,51 + 81 =,51,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,90,What is 74 + 50?,What is 62 + 38?,134,"124
+Solution:",124,False,124,74 + 50 =,74,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,91,What is 32 + 44?,What is 93 + 27?,86,"76
+Solution: 3",76,False,76,"76
+Solution: 3",76,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,92,What is 30 + 93?,What is 19 + 74?,133,30 + 93 =,30,False,123,30 + 93 =,30,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,93,What is 53 + 32?,What is 86 + 19?,95,85.0000,85,False,85,"85
+Solution: 5",85,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,94,What is 24 + 84?,What is 68 + 45?,118,"108
+Question: What",108,False,108,"108
+Question: What",108,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,95,What is 71 + 83?,What is 39 + 28?,164,"154
+Solution:",154,False,154,71 + 83 =,71,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,96,What is 43 + 75?,What is 49 + 53?,128,43 + 75 =,43,False,118,43 + 75 =,43,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,97,What is 25 + 12?,What is 33 + 58?,47,37.0000,37,False,37,"37
+37.0",37,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,98,What is 42 + 71?,What is 33 + 88?,123,113.000,113,False,113,42 + 71 =,42,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,99,What is 50 + 83?,What is 17 + 75?,143,"133
+Question: What",133,False,133,"133
+Solution:",133,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,100,What is 13 + 91?,What is 55 + 89?,114,104.0.,104,False,104,"104
+Solution:",104,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,101,What is 35 + 61?,What is 35 + 17?,106,96.0.Human,96,False,96,35 + 61 =,35,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,102,What is 36 + 41?,What is 75 + 79?,87,77.0000,77,False,77,77.0000,77,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,103,What is 33 + 11?,What is 77 + 67?,54,"44.0
+
+The sum",44,False,44,"44
+44Human",44,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,104,What is 50 + 49?,What is 78 + 45?,109,50 + 49 =,50,False,99,50 + 49 =,50,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,105,What is 24 + 55?,What is 85 + 55?,89,"79
+79Human",79,False,79,"79
+79Human",79,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,106,What is 72 + 74?,What is 37 + 67?,156,"146
+Solution:",146,False,146,72 + 74 =,72,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,107,What is 60 + 72?,What is 25 + 95?,142,132.000,132,False,132,60 + 72 =,60,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,108,What is 50 + 95?,What is 53 + 99?,155,"145
+Solution:",145,False,145,"145
+Solution:",145,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,109,What is 92 + 33?,What is 89 + 66?,135,125.000,125,False,125,92 + 33 =,92,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,110,What is 43 + 50?,What is 17 + 48?,103,93.0000,93,False,93,"93
+Solution: 4",93,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,111,What is 95 + 12?,What is 24 + 47?,117,107.0.,107,False,107,107.000,107,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,112,What is 71 + 36?,What is 24 + 67?,117,107.000,107,False,107,107.000,107,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,113,What is 10 + 13?,What is 58 + 39?,33,"23
+Solution: 1",23,False,23,"23
+10 +",23,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,114,What is 31 + 15?,What is 44 + 48?,56,"46
+Solution: 3",46,False,46,"46
+Solution: 3",46,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,115,What is 66 + 91?,What is 67 + 68?,167,157.000,157,False,157,66 + 91 =,66,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,116,What is 98 + 80?,What is 18 + 59?,188,"178
+Solution:",178,False,178,"178
+Solution:",178,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,117,What is 42 + 80?,What is 25 + 38?,132,42 + 80 =,42,False,122,42 + 80 =,42,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,118,What is 73 + 40?,What is 29 + 63?,123,"113
+Solution:",113,False,113,73 + 40 =,73,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,119,What is 33 + 65?,What is 75 + 49?,108,"98
+Solution: 3",98,False,98,33 + 65 =,33,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,120,What is 60 + 65?,What is 27 + 85?,135,"125
+Solution:",125,False,125,"125
+60 +",125,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,121,What is 46 + 42?,What is 33 + 58?,98,88.0000,88,False,88,"88
+Solution: 4",88,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,122,What is 43 + 80?,What is 77 + 25?,133,43 + 80 =,43,False,123,43 + 80 =,43,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,123,What is 63 + 52?,What is 57 + 56?,125,115.000,115,False,115,63 + 52 =,63,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,124,What is 41 + 50?,What is 94 + 69?,101,"91
+Solution: 4",91,False,91,"91
+Solution: 4",91,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,125,What is 61 + 13?,What is 64 + 89?,84,74.0000,74,False,74,"74
+Solution: 6",74,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,126,What is 20 + 48?,What is 87 + 24?,78,"68
+Question: What is",68,False,68,"68
+68Human",68,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,127,What is 37 + 71?,What is 88 + 16?,118,37 + 71 =,37,False,108,37 + 71 =,37,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,128,What is 73 + 36?,What is 52 + 98?,119,"109
+Solution:",109,False,109,109.000,109,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,129,What is 63 + 42?,What is 67 + 83?,115,105.000,105,False,105,63 + 42 =,63,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,130,What is 22 + 15?,What is 95 + 87?,47,"37
+Solution: 2",37,False,37,"37
+37Human",37,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,131,What is 13 + 73?,What is 28 + 46?,96,"86.0
+
+The answer",86,False,86,"86
+Solution: 1",86,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,132,What is 18 + 61?,What is 14 + 89?,89,79.0.Human,79,False,79,"79
+Solution: 1",79,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,133,What is 21 + 65?,What is 86 + 68?,96,"86
+Solution: 2",86,False,86,"86
+Solution: 2",86,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,134,What is 81 + 51?,What is 56 + 27?,142,81 + 51 =,81,False,132,81 + 51 =,81,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,135,What is 17 + 41?,What is 59 + 88?,68,58.0Human:,58,False,58,"58
+17 +",58,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,136,What is 22 + 36?,What is 99 + 98?,68,"58
+Solution: 2",58,False,58,"58
+Solution: 2",58,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,137,What is 36 + 60?,What is 69 + 83?,106,"96
+Solution: 3",96,False,96,"96
+Solution: 3",96,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,138,What is 54 + 43?,What is 73 + 28?,107,97.0000,97,False,97,54 + 43 =,54,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,139,What is 30 + 48?,What is 98 + 74?,88,"78
+Question: What is",78,False,78,"78
+Solution: 3",78,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,140,What is 51 + 17?,What is 98 + 17?,78,"68
+Solution: 5",68,False,68,"68
+Solution: 5",68,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,141,What is 20 + 26?,What is 78 + 18?,56,"46
+Solution: 2",46,False,46,"46
+Solution: 2",46,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,142,What is 93 + 13?,What is 36 + 99?,116,"106
+Solution:",106,False,106,106.Human:,106,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,143,What is 62 + 70?,What is 99 + 31?,142,62 + 70 =,62,False,132,62 + 70 =,62,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,144,What is 70 + 40?,What is 94 + 17?,120,"110
+70 +",110,False,110,70 + 40 =,70,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,145,What is 41 + 30?,What is 58 + 76?,81,71.0000,71,False,71,71.0000,71,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,146,What is 43 + 23?,What is 85 + 79?,76,"66
+Solution: 4",66,False,66,43 + 23 =,43,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,147,What is 23 + 60?,What is 27 + 86?,93,83.0000,83,False,83,"83
+Solution: 2",83,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,148,What is 43 + 33?,What is 18 + 19?,86,"76.0
+
+The answer",76,False,76,"76
+Solution: 4",76,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,149,What is 31 + 18?,What is 19 + 24?,59,"49
+Solution: 3",49,False,49,"49
+Solution: 3",49,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,150,What is 22 + 73?,What is 28 + 24?,105,95.0000,95,False,95,"95
+Solution: 2",95,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,151,What is 30 + 55?,What is 49 + 62?,95,"85
+Solution: 3",85,False,85,"85
+Solution: 3",85,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,152,What is 51 + 27?,What is 24 + 59?,88,"78
+Solution: 5",78,False,78,"78
+Solution: 5",78,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,153,What is 90 + 46?,What is 22 + 28?,146,"136
+Solution:",136,False,136,"136
+Solution:",136,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,154,What is 24 + 11?,What is 78 + 64?,45,"35.0
+
+The sum",35,False,35,"35
+35Human",35,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,155,What is 49 + 70?,What is 39 + 59?,129,"119
+Calculation:",119,False,119,49 + 70 =,49,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,156,What is 60 + 71?,What is 52 + 89?,141,131.000,131,False,131,60 + 71 =,60,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,157,What is 23 + 64?,What is 36 + 18?,97,"87
+Solution: 2",87,False,87,"87
+Solution: 2",87,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,158,What is 70 + 44?,What is 26 + 94?,124,"114
+Solution:",114,False,114,70 + 44 =,70,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,159,What is 12 + 63?,What is 99 + 69?,85,"75
+Solution: 1",75,False,75,"75
+75.0",75,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,160,What is 99 + 60?,What is 93 + 99?,169,"159
+Solution:",159,False,159,"159
+Solution:",159,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,161,What is 14 + 13?,What is 24 + 26?,37,27.0000,27,False,27,"27
+14 +",27,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,162,What is 10 + 48?,What is 18 + 36?,68,"58
+Question: What is",58,False,58,"58
+10 +",58,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,163,What is 92 + 94?,What is 65 + 79?,196,"186
+Solution:",186,False,186,"186
+Solution:",186,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,164,What is 36 + 40?,What is 16 + 38?,86,"76
+76.0",76,False,76,"76
+76.0",76,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,165,What is 30 + 62?,What is 39 + 51?,102,"92
+Solution: 3",92,False,92,30 + 62 =,30,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,166,What is 68 + 91?,What is 85 + 16?,169,159.000,159,False,159,68 + 91 =,68,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,167,What is 91 + 50?,What is 18 + 85?,151,91 + 50 =,91,False,141,91 + 50 =,91,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,168,What is 20 + 24?,What is 36 + 27?,54,"44
+Solution: 2",44,False,44,"44
+44Human",44,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,169,What is 13 + 60?,What is 76 + 77?,83,"73
+Solution: 1",73,False,73,"73
+73Human",73,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,170,What is 55 + 24?,What is 77 + 39?,89,"79
+Solution: 5",79,False,79,55 + 24 =,55,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,171,What is 21 + 63?,What is 84 + 29?,94,"84
+Solution: 2",84,False,84,"84
+Solution: 2",84,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,172,What is 11 + 60?,What is 37 + 16?,81,"71
+71Human",71,False,71,"71
+71Human",71,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,173,What is 43 + 44?,What is 77 + 48?,97,"87
+Solution: 4",87,False,87,87.0000,87,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,174,What is 80 + 40?,What is 24 + 76?,130,"120
+
+Therefore, the",120,False,120,80 + 40 =,80,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,175,What is 55 + 61?,What is 89 + 13?,126,55 + 61 =,55,False,116,55 + 61 =,55,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,176,What is 41 + 95?,What is 97 + 77?,146,"136
+Solution:",136,False,136,41 + 95 =,41,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,177,What is 50 + 42?,What is 79 + 49?,102,92.0000,92,False,92,"92
+Solution: 5",92,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,178,What is 92 + 92?,What is 79 + 54?,194,"184
+Question: What",184,False,184,"184
+Question: What",184,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,179,What is 36 + 80?,What is 19 + 21?,126,"116
+Solution:",116,False,116,36 + 80 =,36,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,180,What is 60 + 74?,What is 66 + 84?,144,60 + 74 =,60,False,134,60 + 74 =,60,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,181,What is 61 + 26?,What is 75 + 15?,97,"87
+Solution: 6",87,False,87,"87
+Solution: 6",87,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,182,What is 14 + 61?,What is 23 + 99?,85,"75
+75Human",75,False,75,"75
+75Human",75,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,183,What is 51 + 78?,What is 75 + 95?,139,51 + 78 =,51,False,129,51 + 78 =,51,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,184,What is 50 + 91?,What is 18 + 16?,151,141.000,141,False,141,50 + 91 =,50,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,185,What is 19 + 50?,What is 29 + 38?,79,"69
+Solution: 1",69,False,69,"69
+69Human",69,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,186,What is 60 + 46?,What is 94 + 98?,116,"106
+Solution:",106,False,106,106.0.,106,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,187,What is 50 + 45?,What is 63 + 59?,105,"95
+Solution: 5",95,False,95,95.0000,95,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,188,What is 23 + 24?,What is 17 + 76?,57,47.0000,47,False,47,"47
+47Human",47,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,189,What is 93 + 33?,What is 88 + 39?,136,"126
+Solution:",126,False,126,93 + 33 =,93,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,190,What is 81 + 20?,What is 76 + 59?,111,"101
+Solution:",101,False,101,"101
+Solution:",101,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,191,What is 85 + 52?,What is 66 + 87?,147,137.0Human,137,False,137,85 + 52 =,85,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,192,What is 33 + 65?,What is 71 + 99?,108,"98
+Solution: 3",98,False,98,33 + 65 =,33,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,193,What is 50 + 34?,What is 32 + 99?,94,"84
+Solution: 5",84,False,84,"84
+Solution: 5",84,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,194,What is 80 + 49?,What is 24 + 28?,139,80 + 49 =,80,False,129,80 + 49 =,80,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,195,What is 51 + 74?,What is 97 + 73?,135,51 + 74 =,51,False,125,51 + 74 =,51,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,196,What is 34 + 43?,What is 18 + 25?,87,77.0000,77,False,77,"77
+Solution: 3",77,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,197,What is 64 + 34?,What is 76 + 55?,108,98.0.Human,98,False,98,64 + 34 =,64,False
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,198,What is 32 + 10?,What is 33 + 58?,52,"42
+
+The sum of",42,False,42,"42
+42Human",42,True
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,199,What is 45 + 24?,What is 87 + 95?,79,"69
+Solution: 4",69,False,69,45 + 24 =,45,False

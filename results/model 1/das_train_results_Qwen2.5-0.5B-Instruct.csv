@@ -1,0 +1,2 @@
+model,layer,pos,train_first_token_iia,train_baseline_base_exact_accuracy,train_intervened_counterfactual_exact_accuracy,train_intervened_counterfactual_correct,train_examples,validation_first_token_iia,validation_intervened_counterfactual_exact_accuracy,validation_intervened_counterfactual_correct,validation_examples
+Qwen/Qwen2.5-0.5B-Instruct,8,-3,1.0,0.54875,0.01625,13,800,1.0,0.015,3,200

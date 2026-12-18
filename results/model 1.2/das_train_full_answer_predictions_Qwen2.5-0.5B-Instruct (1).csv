@@ -1,0 +1,1652 @@
+model,layer,pos,example_index,high_level_model,base_prompt,source_prompt,expected_answer,high_level_intervened_answer,generated_text,predicted_answer,exact_match,iia_match,baseline_expected_answer,baseline_generated_text,baseline_predicted_answer,baseline_exact_match
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,0,A_carry,What is 92 + 95?,What is 67 + 77?,197,197,"187
+Solution:",,False,False,187,"187
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,1,A_carry,What is 50 + 25?,What is 47 + 54?,85,85,"75
+Question: What is",,False,False,75,"75
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,2,A_carry,What is 60 + 70?,What is 17 + 29?,140,140,"130
+130",,False,False,130,60 + 70 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,3,A_carry,What is 60 + 56?,What is 36 + 55?,126,126,60 + 56 =,,False,False,116,60 + 56 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,4,A_carry,What is 66 + 83?,What is 95 + 38?,159,159,66 + 83 =,,False,False,149,66 + 83 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,5,A_carry,What is 33 + 46?,What is 49 + 58?,89,89,"79
+Solution: 3",,False,False,79,"79
+79Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,6,A_carry,What is 51 + 31?,What is 19 + 32?,92,92,"82
+Solution: 5",,False,False,82,"82
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,7,A_carry,What is 70 + 98?,What is 96 + 47?,178,178,70 + 98 =,,False,False,168,"168
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,8,A_carry,What is 17 + 70?,What is 89 + 55?,97,97,17 + 70 =,,False,False,87,"87
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,9,A_carry,What is 31 + 36?,What is 79 + 47?,77,77,31 + 36 =,,False,False,67,67.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,10,A_carry,What is 21 + 66?,What is 28 + 37?,97,97,"87
+87Human",,False,False,87,"87
+87Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,11,A_carry,What is 67 + 51?,What is 47 + 94?,128,128,67 + 51 =,,False,False,118,67 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,12,A_carry,What is 51 + 23?,What is 25 + 17?,84,84,"74
+Solution: 5",,False,False,74,"74
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,13,A_carry,What is 74 + 53?,What is 88 + 47?,137,137,74 + 53 =,,False,False,127,74 + 53 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,14,A_carry,What is 95 + 82?,What is 65 + 18?,187,187,"177
+Solution:",,False,False,177,95 + 82 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,15,A_carry,What is 31 + 56?,What is 78 + 26?,97,97,"87
+Solution: 3",,False,False,87,"87
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,16,A_carry,What is 71 + 12?,What is 48 + 66?,93,93,"83
+Solution: 7",,False,False,83,"83
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,17,A_carry,What is 60 + 55?,What is 85 + 59?,125,125,60 + 55 =,,False,False,115,60 + 55 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,18,A_carry,What is 23 + 93?,What is 96 + 29?,126,126,"116
+Solution:",,False,False,116,"116
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,19,A_carry,What is 36 + 21?,What is 84 + 17?,67,67,36 + 21 =,,False,False,57,"57
+57.0",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,20,A_carry,What is 46 + 10?,What is 38 + 57?,66,66,"56
+Calculation:",,False,False,56,"56
+Calculation:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,21,A_carry,What is 20 + 84?,What is 45 + 69?,114,114,"104
+Solution:",,False,False,104,"104
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,22,A_carry,What is 75 + 61?,What is 22 + 98?,146,146,75 + 61 =,,False,False,136,75 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,23,A_carry,What is 81 + 10?,What is 78 + 78?,101,101,"91
+Question: What is",,False,False,91,"91
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,24,A_carry,What is 73 + 34?,What is 57 + 86?,117,117,107.Human:,,False,False,107,73 + 34 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,25,A_carry,What is 86 + 91?,What is 78 + 64?,187,187,86 + 91 =,,False,False,177,86 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,26,A_carry,What is 82 + 64?,What is 46 + 97?,156,156,82 + 64 =,,False,False,146,82 + 64 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,27,A_carry,What is 95 + 94?,What is 98 + 75?,199,199,95 + 94 =,,False,False,189,95 + 94 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,28,A_carry,What is 27 + 10?,What is 77 + 65?,47,47,"37
+Solution: 2",,False,False,37,"37
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,29,A_carry,What is 61 + 75?,What is 24 + 79?,146,146,61 + 75 =,,False,False,136,61 + 75 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,30,A_carry,What is 32 + 10?,What is 13 + 17?,52,52,"42
+42Human",,False,False,42,"42
+42Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,31,A_carry,What is 71 + 52?,What is 18 + 38?,133,133,"123
+Solution:",,False,False,123,71 + 52 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,32,A_carry,What is 90 + 31?,What is 81 + 59?,131,131,90 + 31 =,,False,False,121,90 + 31 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,33,A_carry,What is 62 + 30?,What is 16 + 65?,102,102,"92
+Solution: 6",,False,False,92,"92
+Solution: 6",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,34,A_carry,What is 46 + 83?,What is 58 + 15?,139,139,46 + 83 =,,False,False,129,46 + 83 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,35,A_carry,What is 31 + 37?,What is 48 + 43?,78,78,68.0000,,False,False,68,68.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,36,A_carry,What is 15 + 41?,What is 25 + 99?,66,66,"56
+Solution: 1",,False,False,56,"56
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,37,A_carry,What is 35 + 82?,What is 62 + 28?,127,127,35 + 82 =,,False,False,117,35 + 82 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,38,A_carry,What is 85 + 94?,What is 19 + 97?,189,189,"189
+Solution:",,False,False,179,85 + 94 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,39,A_carry,What is 90 + 93?,What is 95 + 36?,193,193,"183
+Solution:",,False,False,183,183.000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,40,A_carry,What is 61 + 35?,What is 15 + 66?,106,106,"96
+Solution: 6",,False,False,96,"96
+Solution: 6",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,41,A_carry,What is 23 + 26?,What is 88 + 18?,59,59,"49
+49Human",,False,False,49,"49
+49Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,42,A_carry,What is 43 + 75?,What is 91 + 69?,128,128,43 + 75 =,,False,False,118,43 + 75 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,43,A_carry,What is 94 + 55?,What is 68 + 45?,159,159,94 + 55 =,,False,False,149,94 + 55 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,44,A_carry,What is 45 + 93?,What is 86 + 74?,148,148,45 + 93 =,,False,False,138,45 + 93 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,45,A_carry,What is 80 + 80?,What is 59 + 96?,170,170,"160
+Question: What",,False,False,160,"160
+Question: What",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,46,A_carry,What is 82 + 27?,What is 99 + 38?,119,119,"109
+Solution:",,False,False,109,"109
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,47,A_carry,What is 30 + 35?,What is 14 + 39?,75,75,"65
+Question: What is",,False,False,65,65.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,48,A_carry,What is 18 + 90?,What is 18 + 27?,118,118,"108
+Solution:",,False,False,108,18 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,49,A_carry,What is 34 + 50?,What is 24 + 57?,94,94,"84
+Solution: 3",,False,False,84,"84
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,50,A_carry,What is 42 + 21?,What is 75 + 56?,73,73,42 + 21 =,,False,False,63,42 + 21 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,51,A_carry,What is 62 + 73?,What is 54 + 38?,145,145,62 + 73 =,,False,False,135,62 + 73 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,52,A_carry,What is 21 + 41?,What is 97 + 44?,72,72,21 + 41 =,,False,False,62,"62
+62Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,53,A_carry,What is 66 + 80?,What is 99 + 88?,156,156,66 + 80 =,,False,False,146,"146
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,54,A_carry,What is 79 + 70?,What is 19 + 14?,159,159,"149
+Solution:",,False,False,149,"149
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,55,A_carry,What is 97 + 21?,What is 56 + 97?,128,128,"118
+Solution:",,False,False,118,"118
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,56,A_carry,What is 72 + 82?,What is 41 + 19?,164,164,"154
+Solution:",,False,False,154,72 + 82 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,57,A_carry,What is 35 + 20?,What is 78 + 75?,65,65,"55
+Calculation:",,False,False,55,"55
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,58,A_carry,What is 93 + 15?,What is 68 + 62?,118,118,"108
+Solution:",,False,False,108,"108
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,59,A_carry,What is 14 + 92?,What is 72 + 28?,116,116,14 + 92 =,,False,False,106,"106
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,60,A_carry,What is 22 + 54?,What is 84 + 37?,86,86,"76
+Solution: 2",,False,False,76,"76
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,61,A_carry,What is 56 + 51?,What is 58 + 35?,117,117,56 + 51 =,,False,False,107,56 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,62,A_carry,What is 44 + 65?,What is 47 + 38?,119,119,"109
+Solution:",,False,False,109,"109
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,63,A_carry,What is 54 + 85?,What is 19 + 42?,149,149,"139
+Solution:",,False,False,139,54 + 85 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,64,A_carry,What is 41 + 26?,What is 89 + 46?,77,77,"67
+Solution: 4",,False,False,67,"67
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,65,A_carry,What is 82 + 57?,What is 36 + 85?,149,149,82 + 57 =,,False,False,139,82 + 57 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,66,A_carry,What is 50 + 56?,What is 59 + 69?,116,116,"106
+Solution:",,False,False,106,"106
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,67,A_carry,What is 29 + 70?,What is 43 + 19?,109,109,"99
+99Human",,False,False,99,"99
+99Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,68,A_carry,What is 10 + 13?,What is 37 + 19?,33,33,"23
+10 +",,False,False,23,"23
+10 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,69,A_carry,What is 90 + 85?,What is 58 + 46?,185,185,"175
+Solution:",,False,False,175,"175
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,70,A_carry,What is 37 + 41?,What is 75 + 86?,88,88,"78
+Solution: 3",,False,False,78,"78
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,71,A_carry,What is 64 + 74?,What is 58 + 13?,148,148,64 + 74 =,,False,False,138,64 + 74 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,72,A_carry,What is 92 + 36?,What is 66 + 64?,138,138,"128
+Solution:",,False,False,128,92 + 36 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,73,A_carry,What is 43 + 96?,What is 95 + 59?,149,149,"139
+Solution:",,False,False,139,43 + 96 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,74,A_carry,What is 24 + 94?,What is 55 + 36?,128,128,"118
+Solution:",,False,False,118,"118
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,75,A_carry,What is 79 + 40?,What is 68 + 53?,129,129,79 + 40 =,,False,False,119,79 + 40 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,76,A_carry,What is 65 + 74?,What is 67 + 63?,149,149,65 + 74 =,,False,False,139,65 + 74 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,77,A_carry,What is 26 + 73?,What is 89 + 34?,109,109,"100
+Question: What",,False,False,99,"109
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,78,A_carry,What is 26 + 82?,What is 19 + 94?,118,118,"108
+Solution:",,False,False,108,"108
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,79,A_carry,What is 40 + 27?,What is 38 + 65?,77,77,"67
+Solution: 4",,False,False,67,"67
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,80,A_carry,What is 78 + 50?,What is 62 + 68?,138,138,78 + 50 =,,False,False,128,78 + 50 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,81,A_carry,What is 28 + 80?,What is 14 + 96?,118,118,"108
+Question: What",,False,False,108,"108
+Question: What",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,82,A_carry,What is 41 + 42?,What is 37 + 19?,93,93,"83
+Solution: 4",,False,False,83,"83
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,83,A_carry,What is 34 + 74?,What is 66 + 56?,118,118,34 + 74 =,,False,False,108,34 + 74 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,84,A_carry,What is 71 + 87?,What is 97 + 58?,168,168,71 + 87 =,,False,False,158,71 + 87 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,85,A_carry,What is 13 + 96?,What is 59 + 23?,119,119,13 + 96 =,,False,False,109,13 + 96 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,86,A_carry,What is 62 + 44?,What is 27 + 26?,116,116,"106
+Solution:",,False,False,106,"106
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,87,A_carry,What is 70 + 89?,What is 54 + 58?,169,169,"159
+Solution:",,False,False,159,"159
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,88,A_carry,What is 25 + 24?,What is 88 + 74?,59,59,25 + 24 =,,False,False,49,25 + 24 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,89,A_carry,What is 31 + 32?,What is 54 + 58?,73,73,"63
+63Human",,False,False,63,"63
+63Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,90,A_carry,What is 14 + 53?,What is 15 + 88?,77,77,"67
+Solution: 1",,False,False,67,"67
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,91,A_carry,What is 28 + 71?,What is 19 + 19?,109,109,"99
+Solution: 2",,False,False,99,"99
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,92,A_carry,What is 24 + 75?,What is 84 + 18?,109,109,"109
+Solution:",,False,False,99,"109
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,93,A_carry,What is 16 + 50?,What is 75 + 76?,76,76,16 + 50 =,,False,False,66,"66
+66Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,94,A_carry,What is 72 + 85?,What is 47 + 34?,167,167,72 + 85 =,,False,False,157,72 + 85 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,95,A_carry,What is 90 + 12?,What is 49 + 43?,112,112,"102
+Solution:",,False,False,102,"102
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,96,A_carry,What is 13 + 75?,What is 26 + 85?,98,98,"88
+Solution: 1",,False,False,88,"88
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,97,A_carry,What is 88 + 41?,What is 16 + 17?,139,139,"129.0
+
+1",,False,False,129,88 + 41 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,98,A_carry,What is 28 + 61?,What is 38 + 29?,99,99,"89
+Solution: 2",,False,False,89,"89
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,99,A_carry,What is 11 + 25?,What is 44 + 39?,46,46,"36
+Question: What is",,False,False,36,"36
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,100,A_carry,What is 85 + 41?,What is 26 + 54?,136,136,85 + 41 =,,False,False,126,85 + 41 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,101,A_carry,What is 81 + 90?,What is 68 + 16?,181,181,"171
+Solution:",,False,False,171,81 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,102,A_carry,What is 81 + 91?,What is 17 + 96?,182,182,81 + 91 =,,False,False,172,81 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,103,A_carry,What is 51 + 91?,What is 38 + 83?,152,152,51 + 91 =,,False,False,142,51 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,104,A_carry,What is 86 + 31?,What is 49 + 18?,127,127,86 + 31 =,,False,False,117,86 + 31 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,105,A_carry,What is 84 + 44?,What is 79 + 58?,138,138,84 + 44 =,,False,False,128,84 + 44 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,106,A_carry,What is 50 + 60?,What is 85 + 76?,120,120,50 + 60 =,,False,False,110,"110
+Question: What",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,107,A_carry,What is 31 + 77?,What is 16 + 29?,118,118,"108
+Solution:",,False,False,108,31 + 77 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,108,A_carry,What is 40 + 30?,What is 96 + 66?,80,80,"70
+Question: What is",,False,False,70,"70
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,109,A_carry,What is 64 + 62?,What is 95 + 76?,136,136,64 + 62 =,,False,False,126,"126
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,110,A_carry,What is 87 + 90?,What is 66 + 96?,187,187,"177
+Solution:",,False,False,177,"177
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,111,A_carry,What is 40 + 88?,What is 13 + 99?,138,138,40 + 88 =,,False,False,128,40 + 88 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,112,A_carry,What is 12 + 95?,What is 13 + 49?,117,117,12 + 95 =,,False,False,107,12 + 95 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,113,A_carry,What is 56 + 32?,What is 56 + 36?,98,98,"88
+Solution: 5",,False,False,88,"88
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,114,A_carry,What is 46 + 63?,What is 68 + 75?,119,119,46 + 63 =,,False,False,109,46 + 63 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,115,A_carry,What is 22 + 13?,What is 83 + 68?,45,45,22 + 13 =,,False,False,35,"35
+35Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,116,A_carry,What is 41 + 94?,What is 53 + 68?,145,145,41 + 94 =,,False,False,135,41 + 94 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,117,A_carry,What is 93 + 62?,What is 29 + 78?,165,165,"155
+Solution:",,False,False,155,93 + 62 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,118,A_carry,What is 82 + 62?,What is 19 + 38?,154,154,"144
+Solution:",,False,False,144,82 + 62 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,119,A_carry,What is 12 + 20?,What is 98 + 23?,42,42,12 + 20 =,,False,False,32,"32
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,120,A_carry,What is 52 + 81?,What is 38 + 43?,143,143,"133
+Solution:",,False,False,133,52 + 81 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,121,A_carry,What is 37 + 51?,What is 89 + 88?,98,98,"88
+Solution: 3",,False,False,88,"88
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,122,A_carry,What is 27 + 90?,What is 23 + 59?,127,127,"117
+Solution:",,False,False,117,"117
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,123,A_carry,What is 53 + 32?,What is 23 + 27?,95,95,"85
+Solution: 5",,False,False,85,"85
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,124,A_carry,What is 36 + 42?,What is 41 + 49?,88,88,"78
+Solution: 3",,False,False,78,"78
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,125,A_carry,What is 54 + 53?,What is 26 + 65?,117,117,54 + 53 =,,False,False,107,54 + 53 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,126,A_carry,What is 63 + 40?,What is 87 + 65?,113,113,63 + 40 =,,False,False,103,"103
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,127,A_carry,What is 75 + 42?,What is 93 + 28?,127,127,75 + 42 =,,False,False,117,75 + 42 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,128,A_carry,What is 51 + 84?,What is 55 + 38?,145,145,51 + 84 =,,False,False,135,51 + 84 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,129,A_carry,What is 49 + 70?,What is 47 + 69?,129,129,49 + 70 =,,False,False,119,49 + 70 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,130,A_carry,What is 35 + 13?,What is 37 + 49?,58,58,"48
+Solution: 3",,False,False,48,"48
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,131,A_carry,What is 10 + 22?,What is 78 + 22?,42,42,10 + 22 =,,False,False,32,"32
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,132,A_carry,What is 72 + 34?,What is 53 + 79?,116,116,"106
+Solution:",,False,False,106,72 + 34 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,133,A_carry,What is 41 + 74?,What is 68 + 65?,125,125,41 + 74 =,,False,False,115,41 + 74 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,134,A_carry,What is 42 + 66?,What is 49 + 75?,118,118,"108
+42 +",,False,False,108,"108
+42 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,135,A_carry,What is 91 + 12?,What is 37 + 26?,113,113,"103
+Solution:",,False,False,103,"103
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,136,A_carry,What is 13 + 15?,What is 19 + 27?,38,38,13 + 15 =,,False,False,28,13 + 15 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,137,A_carry,What is 68 + 20?,What is 27 + 68?,98,98,"88
+Solution: 6",,False,False,88,"88
+Solution: 6",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,138,A_carry,What is 68 + 60?,What is 66 + 35?,138,138,"128
+Solution:",,False,False,128,"128
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,139,A_carry,What is 52 + 62?,What is 86 + 97?,124,124,52 + 62 =,,False,False,114,52 + 62 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,140,A_carry,What is 64 + 34?,What is 98 + 59?,108,108,64 + 34 =,,False,False,98,64 + 34 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,141,A_carry,What is 32 + 17?,What is 56 + 39?,59,59,"49
+Solution: 3",,False,False,49,"49
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,142,A_carry,What is 70 + 50?,What is 62 + 28?,130,130,70 + 50 =,,False,False,120,"120
+Question: What",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,143,A_carry,What is 98 + 60?,What is 22 + 68?,168,168,"158
+Solution:",,False,False,158,"158
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,144,A_carry,What is 46 + 70?,What is 84 + 46?,126,126,46 + 70 =,,False,False,116,46 + 70 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,145,A_carry,What is 21 + 64?,What is 88 + 78?,95,95,"85
+Solution: 2",,False,False,85,"85
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,146,A_carry,What is 70 + 18?,What is 85 + 96?,98,98,"88
+Solution: 7",,False,False,88,"88
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,147,A_carry,What is 75 + 43?,What is 29 + 78?,128,128,75 + 43 =,,False,False,118,75 + 43 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,148,A_carry,What is 11 + 35?,What is 18 + 55?,56,56,"46
+Solution: 1",,False,False,46,46.0.Human,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,149,A_carry,What is 85 + 30?,What is 38 + 27?,125,125,85 + 30 =,,False,False,115,85 + 30 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,150,A_carry,What is 12 + 55?,What is 84 + 16?,77,77,"67
+Solution: 1",,False,False,67,"67
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,151,A_carry,What is 20 + 85?,What is 86 + 14?,115,115,"105
+Question: What",,False,False,105,"105
+Question: What",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,152,A_carry,What is 60 + 68?,What is 26 + 17?,138,138,"128
+Solution:",,False,False,128,"128
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,153,A_carry,What is 31 + 84?,What is 21 + 39?,125,125,"115
+Solution:",,False,False,115,31 + 84 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,154,A_carry,What is 46 + 90?,What is 69 + 39?,146,146,"136
+Solution:",,False,False,136,46 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,155,A_carry,What is 57 + 82?,What is 28 + 36?,149,149,"139
+Solution:",,False,False,139,57 + 82 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,156,A_carry,What is 72 + 84?,What is 97 + 54?,166,166,72 + 84 =,,False,False,156,72 + 84 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,157,A_carry,What is 96 + 40?,What is 55 + 59?,146,146,"136
+Solution:",,False,False,136,"136
+Calculation:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,158,A_carry,What is 80 + 77?,What is 56 + 45?,167,167,157.000,,False,False,157,"157
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,159,A_carry,What is 33 + 70?,What is 92 + 69?,113,113,33 + 70 =,,False,False,103,"103
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,160,A_carry,What is 72 + 90?,What is 76 + 76?,172,172,"162
+Solution:",,False,False,162,72 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,161,A_carry,What is 64 + 61?,What is 83 + 79?,135,135,64 + 61 =,,False,False,125,64 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,162,A_carry,What is 60 + 34?,What is 79 + 62?,104,104,60 + 34 =,,False,False,94,"94
+Solution: 6",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,163,A_carry,What is 30 + 80?,What is 26 + 56?,120,120,30 + 80 =,,False,False,110,30 + 80 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,164,A_carry,What is 25 + 91?,What is 27 + 14?,126,126,"116
+Solution:",,False,False,116,"116
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,165,A_carry,What is 86 + 80?,What is 38 + 67?,176,176,"166
+Solution:",,False,False,166,"166
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,166,A_carry,What is 95 + 61?,What is 37 + 64?,166,166,95 + 61 =,,False,False,156,95 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,167,A_carry,What is 57 + 90?,What is 88 + 38?,157,157,57 + 90 =,,False,False,147,57 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,168,A_carry,What is 31 + 52?,What is 56 + 95?,93,93,"83
+Solution: 3",,False,False,83,"83
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,169,A_carry,What is 13 + 31?,What is 78 + 34?,54,54,"44
+Solution: 1",,False,False,44,"44
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,170,A_carry,What is 44 + 24?,What is 59 + 58?,78,78,44 + 24 =,,False,False,68,44 + 24 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,171,A_carry,What is 15 + 52?,What is 84 + 46?,77,77,15 + 52 =,,False,False,67,"67
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,172,A_carry,What is 76 + 42?,What is 59 + 46?,128,128,76 + 42 =,,False,False,118,76 + 42 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,173,A_carry,What is 45 + 31?,What is 91 + 79?,86,86,"76
+Solution: 4",,False,False,76,76.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,174,A_carry,What is 20 + 31?,What is 28 + 79?,61,61,51.Human: What,,False,False,51,51.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,175,A_carry,What is 31 + 95?,What is 38 + 84?,136,136,31 + 95 =,,False,False,126,31 + 95 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,176,A_carry,What is 75 + 23?,What is 39 + 61?,108,108,75 + 23 =,,False,False,98,75 + 23 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,177,A_carry,What is 26 + 82?,What is 89 + 88?,118,118,"108
+Solution:",,False,False,108,"108
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,178,A_carry,What is 67 + 61?,What is 46 + 47?,138,138,"128
+Solution:",,False,False,128,67 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,179,A_carry,What is 81 + 57?,What is 36 + 59?,148,148,81 + 57 =,,False,False,138,81 + 57 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,180,A_carry,What is 55 + 22?,What is 79 + 22?,87,87,55 + 22 =,,False,False,77,"77
+77Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,181,A_carry,What is 10 + 78?,What is 34 + 47?,98,98,"88
+Solution: 1",,False,False,88,"88
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,182,A_carry,What is 44 + 22?,What is 67 + 53?,76,76,44 + 22 =,,False,False,66,44 + 22 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,183,A_carry,What is 60 + 51?,What is 96 + 54?,121,121,60 + 51 =,,False,False,111,60 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,184,A_carry,What is 43 + 42?,What is 48 + 49?,95,95,"85
+Solution: 4",,False,False,85,"85
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,185,A_carry,What is 45 + 90?,What is 86 + 77?,145,145,45 + 90 =,,False,False,135,45 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,186,A_carry,What is 90 + 41?,What is 18 + 92?,141,141,90 + 41 =,,False,False,131,90 + 41 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,187,A_carry,What is 51 + 15?,What is 89 + 15?,76,76,"66
+Solution: 5",,False,False,66,"66
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,188,A_carry,What is 62 + 97?,What is 18 + 17?,169,169,"159
+Solution:",,False,False,159,62 + 97 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,189,A_carry,What is 50 + 30?,What is 25 + 86?,90,90,"80
+Question: What is",,False,False,80,"80
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,190,A_carry,What is 30 + 76?,What is 18 + 96?,116,116,"106
+Solution:",,False,False,106,106.0.,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,191,A_carry,What is 85 + 83?,What is 22 + 68?,178,178,"168
+Solution:",,False,False,168,85 + 83 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,192,A_carry,What is 75 + 72?,What is 77 + 78?,157,157,147.000,,False,False,147,75 + 72 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,193,A_carry,What is 68 + 41?,What is 69 + 72?,119,119,68 + 41 =,,False,False,109,68 + 41 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,194,A_carry,What is 20 + 36?,What is 65 + 86?,66,66,"56
+Question: What is",,False,False,56,56.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,195,A_carry,What is 25 + 74?,What is 69 + 22?,109,109,"109
+Solution:",,False,False,99,"109
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,196,A_carry,What is 70 + 73?,What is 39 + 16?,153,153,"143
+Question: What",,False,False,143,"143
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,197,A_carry,What is 32 + 66?,What is 48 + 39?,108,108,"98
+Solution: 3",,False,False,98,32 + 66 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,198,A_carry,What is 54 + 42?,What is 45 + 86?,106,106,54 + 42 =,,False,False,96,54 + 42 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,199,A_carry,What is 71 + 82?,What is 68 + 37?,163,163,"153
+Solution:",,False,False,153,71 + 82 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,200,A_carry,What is 42 + 31?,What is 47 + 49?,83,83,"73
+73Human",,False,False,73,73.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,201,A_carry,What is 36 + 42?,What is 69 + 51?,88,88,36 + 42 =,,False,False,78,"78
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,202,A_carry,What is 44 + 54?,What is 43 + 27?,108,108,44 + 54 =,,False,False,98,44 + 54 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,203,A_carry,What is 38 + 81?,What is 28 + 12?,129,129,"119
+
+The sum of",,False,False,119,38 + 81 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,204,A_carry,What is 28 + 20?,What is 54 + 56?,58,58,"48
+48Human",,False,False,48,"48
+48Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,205,A_carry,What is 49 + 50?,What is 78 + 37?,109,109,"99
+99Human",,False,False,99,"99
+99Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,206,A_carry,What is 40 + 88?,What is 99 + 46?,138,138,40 + 88 =,,False,False,128,40 + 88 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,207,A_carry,What is 90 + 74?,What is 96 + 19?,174,174,"164
+Solution:",,False,False,164,"164
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,208,A_carry,What is 81 + 72?,What is 54 + 66?,163,163,"153
+Solution:",,False,False,153,"153
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,209,A_carry,What is 62 + 80?,What is 66 + 88?,152,152,62 + 80 =,,False,False,142,62 + 80 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,210,A_carry,What is 47 + 20?,What is 32 + 88?,77,77,"67
+67Human",,False,False,67,"67
+67Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,211,A_carry,What is 82 + 92?,What is 86 + 17?,184,184,82 + 92 =,,False,False,174,82 + 92 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,212,A_carry,What is 27 + 42?,What is 56 + 46?,79,79,"69
+69Human",,False,False,69,"69
+69Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,213,A_carry,What is 41 + 66?,What is 34 + 89?,117,117,107.000,,False,False,107,107.000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,214,A_carry,What is 33 + 26?,What is 29 + 92?,69,69,"59
+59Human",,False,False,59,"59
+59Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,215,A_carry,What is 52 + 33?,What is 78 + 19?,95,95,"85
+Solution: 5",,False,False,85,"85
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,216,A_carry,What is 13 + 84?,What is 14 + 16?,107,107,"97
+Solution: 1",,False,False,97,"97
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,217,A_carry,What is 41 + 12?,What is 16 + 66?,63,63,"53
+Solution: 4",,False,False,53,"53
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,218,A_carry,What is 64 + 53?,What is 48 + 57?,127,127,64 + 53 =,,False,False,117,64 + 53 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,219,A_carry,What is 20 + 96?,What is 16 + 99?,126,126,"116
+Solution:",,False,False,116,"116
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,220,A_carry,What is 71 + 55?,What is 66 + 97?,136,136,71 + 55 =,,False,False,126,71 + 55 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,221,A_carry,What is 74 + 12?,What is 78 + 77?,96,96,"86
+Solution: 7",,False,False,86,"86
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,222,A_carry,What is 18 + 11?,What is 45 + 99?,39,39,18 + 11 =,,False,False,29,"29
+18 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,223,A_carry,What is 62 + 40?,What is 37 + 57?,112,112,"102
+Solution:",,False,False,102,"102
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,224,A_carry,What is 61 + 32?,What is 94 + 89?,103,103,61 + 32 =,,False,False,93,93.Human: What,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,225,A_carry,What is 55 + 53?,What is 59 + 34?,118,118,55 + 53 =,,False,False,108,55 + 53 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,226,A_carry,What is 15 + 52?,What is 38 + 25?,77,77,"67
+Solution: 1",,False,False,67,"67
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,227,A_carry,What is 57 + 91?,What is 28 + 33?,158,158,57 + 91 =,,False,False,148,57 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,228,A_carry,What is 71 + 77?,What is 75 + 17?,158,158,71 + 77 =,,False,False,148,71 + 77 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,229,A_carry,What is 57 + 70?,What is 29 + 74?,137,137,57 + 70 =,,False,False,127,57 + 70 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,230,A_carry,What is 75 + 70?,What is 46 + 24?,155,155,"145
+Question: What",,False,False,145,"145
+75 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,231,A_carry,What is 33 + 10?,What is 94 + 48?,53,53,"43
+Solution: 3",,False,False,43,"43
+43Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,232,A_carry,What is 12 + 96?,What is 18 + 12?,118,118,"108
+12 +",,False,False,108,12 + 96 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,233,A_carry,What is 33 + 54?,What is 94 + 59?,97,97,"87
+Solution: 3",,False,False,87,"87
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,234,A_carry,What is 27 + 81?,What is 66 + 18?,118,118,"108
+Question: What",,False,False,108,"108
+Question: What",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,235,A_carry,What is 53 + 14?,What is 87 + 26?,77,77,"67
+67Human",,False,False,67,"67
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,236,A_carry,What is 69 + 30?,What is 57 + 87?,109,109,69 + 30 =,,False,False,99,69 + 30 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,237,A_carry,What is 80 + 95?,What is 39 + 39?,185,185,"175
+Solution:",,False,False,175,80 + 95 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,238,A_carry,What is 81 + 65?,What is 33 + 98?,156,156,81 + 65 =,,False,False,146,81 + 65 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,239,A_carry,What is 61 + 51?,What is 95 + 97?,122,122,61 + 51 =,,False,False,112,61 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,240,A_carry,What is 53 + 85?,What is 27 + 36?,148,148,"138
+Solution:",,False,False,138,53 + 85 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,241,A_carry,What is 95 + 11?,What is 66 + 55?,116,116,"106
+Solution:",,False,False,106,"106
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,242,A_carry,What is 43 + 45?,What is 69 + 42?,98,98,43 + 45 =,,False,False,88,43 + 45 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,243,A_carry,What is 45 + 30?,What is 39 + 35?,85,85,"75
+Question: What is",,False,False,75,"75
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,244,A_carry,What is 15 + 13?,What is 73 + 98?,38,38,15 + 13 =,,False,False,28,"28
+15 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,245,A_carry,What is 10 + 68?,What is 48 + 46?,88,88,"78
+Question: What is",,False,False,78,"78
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,246,A_carry,What is 77 + 40?,What is 78 + 42?,127,127,77 + 40 =,,False,False,117,77 + 40 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,247,A_carry,What is 75 + 23?,What is 79 + 89?,108,108,75 + 23 =,,False,False,98,75 + 23 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,248,A_carry,What is 76 + 23?,What is 46 + 59?,109,109,"109
+Solution:",,False,False,99,76 + 23 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,249,A_carry,What is 70 + 77?,What is 84 + 26?,157,157,"147
+Question: What",,False,False,147,"147
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,250,A_carry,What is 95 + 74?,What is 58 + 63?,179,179,95 + 74 =,,False,False,169,95 + 74 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,251,A_carry,What is 40 + 94?,What is 99 + 76?,144,144,40 + 94 =,,False,False,134,40 + 94 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,252,A_carry,What is 87 + 21?,What is 29 + 13?,118,118,"108
+Solution:",,False,False,108,87 + 21 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,253,A_carry,What is 11 + 11?,What is 34 + 77?,32,32,"22
+Question: What is",,False,False,22,"22
+22Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,254,A_carry,What is 53 + 25?,What is 33 + 19?,88,88,"78
+Solution: 5",,False,False,78,"78
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,255,A_carry,What is 22 + 73?,What is 63 + 98?,105,105,"95
+Solution: 2",,False,False,95,"95
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,256,A_carry,What is 74 + 94?,What is 29 + 53?,178,178,74 + 94 =,,False,False,168,74 + 94 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,257,A_carry,What is 92 + 63?,What is 67 + 26?,165,165,"155
+Solution:",,False,False,155,92 + 63 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,258,A_carry,What is 53 + 95?,What is 29 + 29?,158,158,"148
+Solution:",,False,False,148,53 + 95 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,259,A_carry,What is 84 + 91?,What is 66 + 79?,185,185,84 + 91 =,,False,False,175,84 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,260,A_carry,What is 71 + 20?,What is 59 + 23?,101,101,"91
+Question: What is",,False,False,91,"91
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,261,A_carry,What is 73 + 55?,What is 18 + 77?,138,138,73 + 55 =,,False,False,128,73 + 55 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,262,A_carry,What is 60 + 56?,What is 73 + 97?,126,126,60 + 56 =,,False,False,116,60 + 56 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,263,A_carry,What is 53 + 92?,What is 66 + 46?,155,155,53 + 92 =,,False,False,145,53 + 92 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,264,A_carry,What is 16 + 70?,What is 94 + 56?,96,96,16 + 70 =,,False,False,86,"86
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,265,A_carry,What is 28 + 40?,What is 16 + 55?,78,78,"68
+68Human",,False,False,68,"68
+68Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,266,A_carry,What is 40 + 33?,What is 65 + 19?,83,83,"73
+Question: What is",,False,False,73,73.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,267,A_carry,What is 91 + 28?,What is 49 + 38?,129,129,"119
+Solution:",,False,False,119,"119
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,268,A_carry,What is 17 + 40?,What is 55 + 38?,67,67,"57
+17 +",,False,False,57,"57
+17 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,269,A_carry,What is 76 + 70?,What is 18 + 56?,156,156,"146
+Solution:",,False,False,146,"146
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,270,A_carry,What is 91 + 90?,What is 68 + 25?,191,191,"181
+Solution:",,False,False,181,"181
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,271,A_carry,What is 16 + 60?,What is 85 + 49?,86,86,16 + 60 =,,False,False,76,"76
+76.0",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,272,A_carry,What is 25 + 11?,What is 78 + 56?,46,46,"36
+36Human",,False,False,36,"36
+36Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,273,A_carry,What is 67 + 52?,What is 99 + 49?,129,129,67 + 52 =,,False,False,119,67 + 52 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,274,A_carry,What is 58 + 51?,What is 29 + 82?,119,119,58 + 51 =,,False,False,109,58 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,275,A_carry,What is 22 + 34?,What is 26 + 69?,66,66,"56
+Solution: 2",,False,False,56,"56
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,276,A_carry,What is 41 + 78?,What is 59 + 16?,129,129,41 + 78 =,,False,False,119,41 + 78 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,277,A_carry,What is 77 + 32?,What is 49 + 47?,119,119,"109
+Solution:",,False,False,109,"109
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,278,A_carry,What is 53 + 73?,What is 67 + 65?,136,136,53 + 73 =,,False,False,126,53 + 73 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,279,A_carry,What is 32 + 76?,What is 15 + 38?,118,118,"108
+Solution:",,False,False,108,"108
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,280,A_carry,What is 70 + 45?,What is 93 + 98?,125,125,70 + 45 =,,False,False,115,70 + 45 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,281,A_carry,What is 92 + 87?,What is 56 + 34?,189,189,"189
+Solution:",,False,False,179,"189
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,282,A_carry,What is 56 + 81?,What is 13 + 49?,147,147,"137
+Solution:",,False,False,137,56 + 81 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,283,A_carry,What is 62 + 42?,What is 38 + 44?,114,114,"104
+Solution:",,False,False,104,"104
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,284,A_carry,What is 25 + 92?,What is 96 + 87?,127,127,"117
+Solution:",,False,False,117,"117
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,285,A_carry,What is 71 + 23?,What is 68 + 28?,104,104,"94
+Solution: 7",,False,False,94,"94
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,286,A_carry,What is 33 + 83?,What is 85 + 65?,126,126,33 + 83 =,,False,False,116,33 + 83 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,287,A_carry,What is 22 + 66?,What is 98 + 37?,98,98,"88
+Question: What is",,False,False,88,"88
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,288,A_carry,What is 96 + 50?,What is 55 + 29?,156,156,96 + 50 =,,False,False,146,96 + 50 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,289,A_carry,What is 31 + 37?,What is 16 + 49?,78,78,68.0000,,False,False,68,68.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,290,A_carry,What is 25 + 94?,What is 97 + 33?,129,129,25 + 94 =,,False,False,119,"119
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,291,A_carry,What is 81 + 34?,What is 45 + 49?,125,125,81 + 34 =,,False,False,115,81 + 34 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,292,A_carry,What is 51 + 60?,What is 88 + 84?,121,121,51 + 60 =,,False,False,111,"111
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,293,A_carry,What is 94 + 64?,What is 76 + 15?,168,168,94 + 64 =,,False,False,158,94 + 64 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,294,A_carry,What is 97 + 80?,What is 91 + 19?,187,187,"177
+Solution:",,False,False,177,97 + 80 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,295,A_carry,What is 92 + 54?,What is 56 + 28?,156,156,92 + 54 =,,False,False,146,92 + 54 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,296,A_carry,What is 14 + 12?,What is 28 + 62?,36,36,14 + 12 =,,False,False,26,"26
+14 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,297,A_carry,What is 52 + 11?,What is 34 + 69?,73,73,"63
+63Human",,False,False,63,"63
+63Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,298,A_carry,What is 72 + 41?,What is 27 + 93?,123,123,72 + 41 =,,False,False,113,72 + 41 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,299,A_carry,What is 94 + 85?,What is 57 + 76?,189,189,"180
+Solution:",,False,False,179,"180
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,300,A_carry,What is 38 + 20?,What is 15 + 78?,68,68,"58
+Solution: 3",,False,False,58,"58
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,301,A_carry,What is 58 + 11?,What is 54 + 96?,79,79,58 + 11 =,,False,False,69,"69
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,302,A_carry,What is 72 + 90?,What is 48 + 89?,172,172,"162
+Solution:",,False,False,162,72 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,303,A_carry,What is 56 + 32?,What is 96 + 18?,98,98,"88
+Solution: 5",,False,False,88,"88
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,304,A_carry,What is 45 + 93?,What is 55 + 19?,148,148,45 + 93 =,,False,False,138,45 + 93 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,305,A_carry,What is 56 + 30?,What is 82 + 88?,96,96,"86
+Solution: 5",,False,False,86,"86
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,306,A_carry,What is 36 + 13?,What is 87 + 29?,59,59,36 + 13 =,,False,False,49,49.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,307,A_carry,What is 52 + 62?,What is 59 + 92?,124,124,52 + 62 =,,False,False,114,52 + 62 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,308,A_carry,What is 42 + 57?,What is 85 + 99?,109,109,42 + 57 =,,False,False,99,42 + 57 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,309,A_carry,What is 39 + 80?,What is 68 + 26?,129,129,39 + 80 =,,False,False,119,39 + 80 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,310,A_carry,What is 71 + 96?,What is 39 + 29?,177,177,"167
+Solution:",,False,False,167,"167
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,311,A_carry,What is 28 + 91?,What is 47 + 95?,129,129,"119
+Solution:",,False,False,119,"119
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,312,A_carry,What is 31 + 54?,What is 37 + 17?,95,95,"85
+Solution: 3",,False,False,85,"85
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,313,A_carry,What is 45 + 44?,What is 79 + 63?,99,99,45 + 44 =,,False,False,89,45 + 44 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,314,A_carry,What is 43 + 35?,What is 66 + 66?,88,88,"78
+Solution: 4",,False,False,78,78.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,315,A_carry,What is 24 + 15?,What is 13 + 18?,49,49,"39
+39Human",,False,False,39,"39
+39Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,316,A_carry,What is 23 + 90?,What is 78 + 94?,123,123,"113
+Solution:",,False,False,113,"113
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,317,A_carry,What is 54 + 22?,What is 24 + 68?,86,86,"76
+76Human",,False,False,76,"76
+76.0",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,318,A_carry,What is 20 + 11?,What is 34 + 18?,41,41,"31
+31Human",,False,False,31,"31.0
+
+The sum",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,319,A_carry,What is 22 + 12?,What is 39 + 38?,44,44,"34
+34Human",,False,False,34,"34
+34Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,320,A_carry,What is 61 + 23?,What is 38 + 89?,94,94,"84
+Solution: 6",,False,False,84,61 + 23 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,321,A_carry,What is 60 + 51?,What is 47 + 34?,121,121,60 + 51 =,,False,False,111,60 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,322,A_carry,What is 56 + 83?,What is 66 + 66?,149,149,"139
+Solution:",,False,False,139,56 + 83 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,323,A_carry,What is 80 + 63?,What is 75 + 16?,153,153,80 + 63 =,,False,False,143,80 + 63 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,324,A_carry,What is 35 + 43?,What is 17 + 19?,88,88,78.0000,,False,False,78,"78
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,325,A_carry,What is 61 + 48?,What is 66 + 89?,119,119,"109
+Solution:",,False,False,109,"109
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,326,A_carry,What is 64 + 94?,What is 37 + 39?,168,168,64 + 94 =,,False,False,158,64 + 94 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,327,A_carry,What is 54 + 15?,What is 18 + 42?,79,79,"79
+Solution: 5",,False,False,69,"79
+79Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,328,A_carry,What is 11 + 24?,What is 29 + 66?,45,45,11 + 24 =,,False,False,35,"35
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,329,A_carry,What is 14 + 10?,What is 76 + 95?,34,34,14 + 10 =,,False,False,24,"24
+14 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,330,A_carry,What is 76 + 60?,What is 68 + 38?,146,146,"136
+Solution:",,False,False,136,"136
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,331,A_carry,What is 41 + 81?,What is 39 + 54?,132,132,41 + 81 =,,False,False,122,41 + 81 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,332,A_carry,What is 43 + 81?,What is 84 + 39?,134,134,43 + 81 =,,False,False,124,43 + 81 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,333,A_carry,What is 21 + 14?,What is 39 + 86?,45,45,"35
+Question: What is",,False,False,35,"35
+35Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,334,A_carry,What is 45 + 12?,What is 49 + 94?,67,67,45 + 12 =,,False,False,57,"57
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,335,A_carry,What is 96 + 90?,What is 24 + 48?,196,196,"186
+Solution:",,False,False,186,"186
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,336,A_carry,What is 84 + 41?,What is 74 + 68?,135,135,84 + 41 =,,False,False,125,84 + 41 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,337,A_carry,What is 23 + 64?,What is 36 + 95?,97,97,"87
+Solution: 2",,False,False,87,"87
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,338,A_carry,What is 43 + 46?,What is 86 + 39?,99,99,43 + 46 =,,False,False,89,43 + 46 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,339,A_carry,What is 74 + 90?,What is 53 + 39?,174,174,"164
+Solution:",,False,False,164,"164
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,340,A_carry,What is 91 + 21?,What is 98 + 42?,122,122,91 + 21 =,,False,False,112,"112
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,341,A_carry,What is 60 + 13?,What is 17 + 75?,83,83,"73
+73Human",,False,False,73,"73
+73Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,342,A_carry,What is 67 + 30?,What is 36 + 77?,107,107,97.0.Human,,False,False,97,97.0.Human,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,343,A_carry,What is 24 + 20?,What is 43 + 38?,54,54,"44
+44Human",,False,False,44,"44
+44Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,344,A_carry,What is 35 + 51?,What is 19 + 69?,96,96,"86
+Solution: 3",,False,False,86,"86
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,345,A_carry,What is 12 + 93?,What is 68 + 27?,115,115,12 + 93 =,,False,False,105,12 + 93 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,346,A_carry,What is 80 + 84?,What is 69 + 93?,174,174,"164
+Solution:",,False,False,164,"164
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,347,A_carry,What is 55 + 22?,What is 38 + 63?,87,87,55 + 22 =,,False,False,77,"77
+77Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,348,A_carry,What is 30 + 26?,What is 54 + 58?,66,66,"56
+Solution: 3",,False,False,56,"56
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,349,A_carry,What is 83 + 61?,What is 45 + 99?,154,154,83 + 61 =,,False,False,144,83 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,350,A_carry,What is 93 + 23?,What is 77 + 14?,126,126,"116
+Solution:",,False,False,116,"116
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,351,A_carry,What is 31 + 83?,What is 74 + 58?,124,124,31 + 83 =,,False,False,114,31 + 83 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,352,A_carry,What is 55 + 11?,What is 46 + 95?,76,76,"66
+Solution: 5",,False,False,66,"66
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,353,A_carry,What is 47 + 92?,What is 63 + 19?,149,149,"139
+Solution:",,False,False,139,47 + 92 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,354,A_carry,What is 72 + 95?,What is 79 + 69?,177,177,72 + 95 =,,False,False,167,72 + 95 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,355,A_carry,What is 93 + 55?,What is 26 + 87?,158,158,93 + 55 =,,False,False,148,93 + 55 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,356,A_carry,What is 60 + 57?,What is 87 + 56?,127,127,60 + 57 =,,False,False,117,60 + 57 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,357,A_carry,What is 73 + 66?,What is 88 + 34?,149,149,73 + 66 =,,False,False,139,73 + 66 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,358,A_carry,What is 23 + 12?,What is 76 + 75?,45,45,"35
+Solution: 2",,False,False,35,"35
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,359,A_carry,What is 32 + 95?,What is 39 + 56?,137,137,32 + 95 =,,False,False,127,32 + 95 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,360,A_carry,What is 74 + 32?,What is 64 + 68?,116,116,"106
+Solution:",,False,False,106,74 + 32 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,361,A_carry,What is 22 + 72?,What is 27 + 73?,104,104,"94
+Solution: 2",,False,False,94,"94
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,362,A_carry,What is 25 + 81?,What is 16 + 94?,116,116,"106
+Solution:",,False,False,106,"106
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,363,A_carry,What is 13 + 41?,What is 24 + 79?,64,64,"54
+Solution: 1",,False,False,54,"54
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,364,A_carry,What is 10 + 36?,What is 69 + 65?,56,56,"46
+Solution: 1",,False,False,46,46.0.Human,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,365,A_carry,What is 86 + 90?,What is 35 + 97?,186,186,"176
+Solution:",,False,False,176,86 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,366,A_carry,What is 80 + 32?,What is 59 + 42?,122,122,80 + 32 =,,False,False,112,80 + 32 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,367,A_carry,What is 84 + 60?,What is 49 + 88?,154,154,84 + 60 =,,False,False,144,84 + 60 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,368,A_carry,What is 90 + 39?,What is 59 + 76?,139,139,90 + 39 =,,False,False,129,90 + 39 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,369,A_carry,What is 15 + 64?,What is 68 + 57?,89,89,15 + 64 =,,False,False,79,"79
+79Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,370,A_carry,What is 60 + 65?,What is 17 + 66?,135,135,"125
+125",,False,False,125,"125
+60 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,371,A_carry,What is 32 + 40?,What is 86 + 89?,82,82,"72
+Question: What is",,False,False,72,"72
+72Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,372,A_carry,What is 70 + 31?,What is 66 + 57?,111,111,"101
+Solution:",,False,False,101,"101
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,373,A_carry,What is 51 + 92?,What is 11 + 69?,153,153,51 + 92 =,,False,False,143,51 + 92 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,374,A_carry,What is 96 + 91?,What is 68 + 89?,197,197,"187
+Solution:",,False,False,187,96 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,375,A_carry,What is 30 + 45?,What is 69 + 49?,85,85,"75
+Question: What is",,False,False,75,"75
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,376,A_carry,What is 73 + 12?,What is 26 + 17?,95,95,"85
+Solution: 7",,False,False,85,"85
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,377,A_carry,What is 32 + 85?,What is 66 + 95?,127,127,32 + 85 =,,False,False,117,32 + 85 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,378,A_carry,What is 82 + 41?,What is 18 + 33?,133,133,82 + 41 =,,False,False,123,82 + 41 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,379,A_carry,What is 52 + 35?,What is 56 + 48?,97,97,"87
+Solution: 5",,False,False,87,87.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,380,A_carry,What is 73 + 85?,What is 49 + 97?,168,168,73 + 85 =,,False,False,158,73 + 85 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,381,A_carry,What is 22 + 95?,What is 67 + 36?,127,127,"117
+Solution:",,False,False,117,"117
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,382,A_carry,What is 70 + 11?,What is 29 + 41?,91,91,"81
+Question: What is",,False,False,81,"81
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,383,A_carry,What is 20 + 75?,What is 72 + 18?,105,105,"95
+Question: What is",,False,False,95,"95
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,384,A_carry,What is 66 + 51?,What is 88 + 98?,127,127,66 + 51 =,,False,False,117,66 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,385,A_carry,What is 27 + 32?,What is 44 + 56?,69,69,"59
+Question: What is",,False,False,59,"59
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,386,A_carry,What is 43 + 45?,What is 28 + 78?,98,98,43 + 45 =,,False,False,88,43 + 45 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,387,A_carry,What is 86 + 90?,What is 27 + 55?,186,186,"176
+Solution:",,False,False,176,86 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,388,A_carry,What is 81 + 83?,What is 27 + 68?,174,174,"164
+Solution:",,False,False,164,"164
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,389,A_carry,What is 15 + 13?,What is 23 + 38?,38,38,15 + 13 =,,False,False,28,"28
+15 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,390,A_carry,What is 52 + 73?,What is 66 + 69?,135,135,52 + 73 =,,False,False,125,52 + 73 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,391,A_carry,What is 24 + 12?,What is 37 + 95?,46,46,24 + 12 =,,False,False,36,"36
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,392,A_carry,What is 12 + 33?,What is 46 + 78?,55,55,"45
+45Human",,False,False,45,"45
+45Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,393,A_carry,What is 60 + 86?,What is 79 + 51?,156,156,60 + 86 =,,False,False,146,"146
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,394,A_carry,What is 23 + 72?,What is 96 + 25?,105,105,"95
+Solution: 2",,False,False,95,"95
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,395,A_carry,What is 30 + 93?,What is 39 + 75?,133,133,30 + 93 =,,False,False,123,30 + 93 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,396,A_carry,What is 45 + 30?,What is 95 + 28?,85,85,"75
+Question: What is",,False,False,75,"75
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,397,A_carry,What is 73 + 46?,What is 35 + 28?,129,129,119.000,,False,False,119,73 + 46 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,398,A_carry,What is 33 + 44?,What is 17 + 85?,87,87,"77
+Solution: 3",,False,False,77,"77
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,399,A_carry,What is 51 + 17?,What is 38 + 17?,78,78,"68
+Solution: 5",,False,False,68,"68
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,400,A_carry,What is 61 + 15?,What is 68 + 36?,86,86,"76
+Solution: 6",,False,False,76,"76
+76.0",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,401,A_carry,What is 25 + 82?,What is 56 + 44?,117,117,"107
+Solution:",,False,False,107,"107
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,402,A_carry,What is 62 + 26?,What is 95 + 47?,98,98,62 + 26 =,,False,False,88,62 + 26 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,403,A_carry,What is 72 + 96?,What is 77 + 63?,178,178,72 + 96 =,,False,False,168,72 + 96 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,404,A_carry,What is 91 + 88?,What is 49 + 47?,189,189,"179.0
+
+Therefore",,False,False,179,"179
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,405,A_carry,What is 67 + 11?,What is 85 + 58?,88,88,"78
+78.0",,False,False,78,"78
+78.0",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,406,A_carry,What is 43 + 80?,What is 68 + 66?,133,133,43 + 80 =,,False,False,123,43 + 80 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,407,A_carry,What is 48 + 41?,What is 59 + 55?,99,99,48 + 41 =,,False,False,89,48 + 41 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,408,A_carry,What is 28 + 80?,What is 56 + 49?,118,118,"108
+Question: What",,False,False,108,"108
+Question: What",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,409,A_carry,What is 37 + 50?,What is 74 + 98?,97,97,"87
+Solution: 3",,False,False,87,"87
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,410,A_carry,What is 11 + 27?,What is 54 + 39?,48,48,11 + 27 =,,False,False,38,"38
+11 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,411,A_carry,What is 81 + 43?,What is 92 + 19?,134,134,81 + 43 =,,False,False,124,81 + 43 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,412,A_carry,What is 72 + 10?,What is 59 + 16?,92,92,"82
+Question: What is",,False,False,82,"82
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,413,A_carry,What is 90 + 16?,What is 17 + 79?,116,116,"106
+Solution:",,False,False,106,"106
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,414,A_carry,What is 40 + 97?,What is 28 + 52?,147,147,40 + 97 =,,False,False,137,40 + 97 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,415,A_carry,What is 94 + 73?,What is 46 + 56?,177,177,"167
+Solution:",,False,False,167,94 + 73 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,416,A_carry,What is 90 + 34?,What is 23 + 78?,134,134,"124
+Solution:",,False,False,124,90 + 34 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,417,A_carry,What is 83 + 30?,What is 38 + 53?,123,123,83 + 30 =,,False,False,113,83 + 30 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,418,A_carry,What is 52 + 71?,What is 54 + 37?,133,133,52 + 71 =,,False,False,123,52 + 71 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,419,A_carry,What is 62 + 93?,What is 48 + 87?,165,165,"155
+Solution:",,False,False,155,62 + 93 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,420,A_carry,What is 22 + 42?,What is 15 + 86?,74,74,"64
+Solution: 2",,False,False,64,"64
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,421,A_carry,What is 60 + 94?,What is 97 + 96?,164,164,60 + 94 =,,False,False,154,"154
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,422,A_carry,What is 84 + 62?,What is 96 + 79?,156,156,84 + 62 =,,False,False,146,84 + 62 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,423,A_carry,What is 56 + 23?,What is 26 + 34?,89,89,"89
+Solution: 5",,False,False,79,56 + 23 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,424,A_carry,What is 22 + 84?,What is 39 + 33?,116,116,"106
+Solution:",,False,False,106,"106
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,425,A_carry,What is 56 + 63?,What is 35 + 66?,129,129,56 + 63 =,,False,False,119,56 + 63 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,426,A_carry,What is 50 + 90?,What is 88 + 55?,150,150,50 + 90 =,,False,False,140,"140
+Question: What",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,427,A_carry,What is 64 + 31?,What is 58 + 55?,105,105,"95
+Solution: 6",,False,False,95,"95
+Solution: 6",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,428,A_carry,What is 43 + 30?,What is 88 + 78?,83,83,"73
+Solution: 4",,False,False,73,73.0.Human,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,429,A_carry,What is 82 + 51?,What is 57 + 18?,143,143,82 + 51 =,,False,False,133,82 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,430,A_carry,What is 17 + 31?,What is 16 + 96?,58,58,"48
+Solution: 1",,False,False,48,"48
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,431,A_carry,What is 36 + 41?,What is 61 + 39?,87,87,"77
+77Human",,False,False,77,77.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,432,A_carry,What is 73 + 85?,What is 77 + 86?,168,168,73 + 85 =,,False,False,158,73 + 85 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,433,A_carry,What is 42 + 20?,What is 18 + 77?,72,72,"62
+62Human",,False,False,62,"62
+62Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,434,A_carry,What is 96 + 31?,What is 99 + 21?,137,137,96 + 31 =,,False,False,127,96 + 31 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,435,A_carry,What is 96 + 61?,What is 87 + 86?,167,167,96 + 61 =,,False,False,157,96 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,436,A_carry,What is 26 + 10?,What is 14 + 98?,46,46,"36
+Question: What is",,False,False,36,"36
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,437,A_carry,What is 14 + 43?,What is 76 + 49?,67,67,14 + 43 =,,False,False,57,"57
+14 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,438,A_carry,What is 24 + 40?,What is 79 + 38?,74,74,"64
+Question: What is",,False,False,64,"64
+64Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,439,A_carry,What is 43 + 45?,What is 99 + 65?,98,98,43 + 45 =,,False,False,88,43 + 45 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,440,A_carry,What is 83 + 36?,What is 69 + 71?,129,129,83 + 36 =,,False,False,119,83 + 36 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,441,A_carry,What is 32 + 25?,What is 42 + 59?,67,67,"57
+Solution: 3",,False,False,57,"57
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,442,A_carry,What is 73 + 11?,What is 65 + 96?,94,94,"84
+Solution: 7",,False,False,84,"84
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,443,A_carry,What is 10 + 28?,What is 99 + 72?,48,48,10 + 28 =,,False,False,38,"38
+10 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,444,A_carry,What is 95 + 14?,What is 87 + 78?,119,119,"109
+Solution:",,False,False,109,"109
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,445,A_carry,What is 43 + 54?,What is 79 + 66?,107,107,43 + 54 =,,False,False,97,"97
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,446,A_carry,What is 13 + 33?,What is 39 + 85?,56,56,13 + 33 =,,False,False,46,"46
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,447,A_carry,What is 53 + 64?,What is 25 + 55?,127,127,"117
+Solution:",,False,False,117,53 + 64 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,448,A_carry,What is 32 + 93?,What is 46 + 69?,135,135,32 + 93 =,,False,False,125,32 + 93 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,449,A_carry,What is 12 + 53?,What is 79 + 49?,75,75,12 + 53 =,,False,False,65,"65
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,450,A_carry,What is 81 + 15?,What is 46 + 34?,106,106,"96
+Solution: 8",,False,False,96,"96
+Solution: 8",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,451,A_carry,What is 68 + 81?,What is 47 + 98?,159,159,68 + 81 =,,False,False,149,68 + 81 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,452,A_carry,What is 92 + 25?,What is 32 + 68?,127,127,"117
+Calculation:",,False,False,117,"117
+Calculation:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,453,A_carry,What is 56 + 20?,What is 32 + 29?,86,86,"76
+76.0",,False,False,76,"76
+76.0",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,454,A_carry,What is 62 + 64?,What is 54 + 38?,136,136,"126
+Solution:",,False,False,126,"126
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,455,A_carry,What is 44 + 92?,What is 88 + 39?,146,146,44 + 92 =,,False,False,136,44 + 92 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,456,A_carry,What is 85 + 90?,What is 77 + 69?,185,185,85 + 90 =,,False,False,175,85 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,457,A_carry,What is 50 + 81?,What is 97 + 37?,141,141,50 + 81 =,,False,False,131,"131
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,458,A_carry,What is 54 + 65?,What is 76 + 35?,129,129,54 + 65 =,,False,False,119,54 + 65 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,459,A_carry,What is 81 + 60?,What is 85 + 86?,151,151,81 + 60 =,,False,False,141,81 + 60 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,460,A_carry,What is 82 + 34?,What is 82 + 69?,126,126,82 + 34 =,,False,False,116,82 + 34 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,461,A_carry,What is 56 + 20?,What is 48 + 42?,86,86,"76
+76.0",,False,False,76,"76
+76.0",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,462,A_carry,What is 98 + 31?,What is 89 + 14?,139,139,98 + 31 =,,False,False,129,98 + 31 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,463,A_carry,What is 95 + 72?,What is 82 + 98?,177,177,95 + 72 =,,False,False,167,95 + 72 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,464,A_carry,What is 43 + 20?,What is 23 + 48?,73,73,"63
+63Human",,False,False,63,"63
+63Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,465,A_carry,What is 52 + 72?,What is 88 + 67?,134,134,52 + 72 =,,False,False,124,52 + 72 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,466,A_carry,What is 58 + 90?,What is 88 + 25?,158,158,58 + 90 =,,False,False,148,58 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,467,A_carry,What is 80 + 89?,What is 19 + 65?,179,179,"169
+Question: What",,False,False,169,169.000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,468,A_carry,What is 45 + 80?,What is 78 + 77?,135,135,45 + 80 =,,False,False,125,45 + 80 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,469,A_carry,What is 92 + 73?,What is 49 + 72?,175,175,"165
+Solution:",,False,False,165,92 + 73 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,470,A_carry,What is 22 + 97?,What is 88 + 95?,129,129,"119
+Solution:",,False,False,119,"119
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,471,A_carry,What is 52 + 63?,What is 26 + 54?,125,125,"115
+Solution:",,False,False,115,52 + 63 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,472,A_carry,What is 61 + 32?,What is 37 + 64?,103,103,93.Human: What,,False,False,93,93.Human: What,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,473,A_carry,What is 73 + 71?,What is 99 + 18?,154,154,73 + 71 =,,False,False,144,73 + 71 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,474,A_carry,What is 83 + 80?,What is 39 + 97?,173,173,"163
+Solution:",,False,False,163,"163
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,475,A_carry,What is 40 + 22?,What is 13 + 47?,72,72,"62
+Solution: 4",,False,False,62,"62
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,476,A_carry,What is 96 + 31?,What is 78 + 57?,137,137,96 + 31 =,,False,False,127,96 + 31 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,477,A_carry,What is 40 + 84?,What is 19 + 32?,134,134,40 + 84 =,,False,False,124,40 + 84 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,478,A_carry,What is 21 + 56?,What is 67 + 69?,87,87,"77
+77Human",,False,False,77,"77
+77Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,479,A_carry,What is 54 + 25?,What is 73 + 18?,89,89,54 + 25 =,,False,False,79,54 + 25 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,480,A_carry,What is 87 + 32?,What is 86 + 67?,129,129,87 + 32 =,,False,False,119,87 + 32 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,481,A_carry,What is 11 + 84?,What is 53 + 47?,105,105,"95
+Solution: 1",,False,False,95,"95
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,482,A_carry,What is 22 + 74?,What is 95 + 87?,106,106,"96
+Solution: 2",,False,False,96,"96
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,483,A_carry,What is 44 + 25?,What is 67 + 29?,79,79,44 + 25 =,,False,False,69,44 + 25 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,484,A_carry,What is 61 + 46?,What is 57 + 48?,117,117,107.0.,,False,False,107,107.0.,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,485,A_carry,What is 19 + 10?,What is 31 + 19?,39,39,"29
+19 +",,False,False,29,"29
+19 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,486,A_carry,What is 16 + 70?,What is 59 + 55?,96,96,"86
+Solution: 1",,False,False,86,"86
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,487,A_carry,What is 72 + 12?,What is 17 + 97?,94,94,"84
+Question: What is",,False,False,84,"84
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,488,A_carry,What is 80 + 26?,What is 17 + 84?,116,116,"106
+Solution:",,False,False,106,"106
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,489,A_carry,What is 68 + 90?,What is 84 + 27?,168,168,68 + 90 =,,False,False,158,68 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,490,A_carry,What is 40 + 96?,What is 79 + 36?,146,146,40 + 96 =,,False,False,136,40 + 96 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,491,A_carry,What is 14 + 45?,What is 62 + 69?,69,69,14 + 45 =,,False,False,59,"59
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,492,A_carry,What is 11 + 30?,What is 26 + 35?,51,51,"41
+41Human",,False,False,41,"41
+41Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,493,A_carry,What is 31 + 58?,What is 28 + 58?,99,99,31 + 58 =,,False,False,89,31 + 58 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,494,A_carry,What is 54 + 73?,What is 57 + 58?,137,137,54 + 73 =,,False,False,127,54 + 73 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,495,A_carry,What is 35 + 30?,What is 94 + 38?,75,75,35 + 30 =,,False,False,65,"65
+65Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,496,A_carry,What is 38 + 31?,What is 14 + 69?,79,79,38 + 31 =,,False,False,69,38 + 31 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,497,A_carry,What is 13 + 10?,What is 76 + 75?,33,33,13 + 10 =,,False,False,23,"23
+13 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,498,A_carry,What is 82 + 83?,What is 99 + 32?,175,175,"165
+Solution:",,False,False,165,"165
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,499,A_carry,What is 30 + 28?,What is 55 + 99?,68,68,"58
+Solution: 3",,False,False,58,"58
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,500,A_carry,What is 20 + 76?,What is 75 + 59?,106,106,"96
+Solution: 2",,False,False,96,"96
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,501,A_carry,What is 91 + 28?,What is 58 + 37?,129,129,"119
+Solution:",,False,False,119,"119
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,502,A_carry,What is 10 + 48?,What is 84 + 37?,68,68,10 + 48 =,,False,False,58,"58
+10 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,503,A_carry,What is 16 + 22?,What is 12 + 28?,48,48,"38
+16 +",,False,False,38,"38
+16 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,504,A_carry,What is 86 + 21?,What is 45 + 77?,117,117,86 + 21 =,,False,False,107,86 + 21 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,505,A_carry,What is 75 + 31?,What is 53 + 98?,116,116,"106
+Solution:",,False,False,106,"106
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,506,A_carry,What is 24 + 30?,What is 34 + 59?,64,64,"54
+Question: What is",,False,False,54,"54
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,507,A_carry,What is 41 + 30?,What is 76 + 75?,81,81,71.Human: What,,False,False,71,71.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,508,A_carry,What is 32 + 44?,What is 39 + 74?,86,86,"76
+Question: What is",,False,False,76,"76
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,509,A_carry,What is 65 + 82?,What is 56 + 37?,157,157,"147
+Solution:",,False,False,147,65 + 82 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,510,A_carry,What is 36 + 22?,What is 55 + 47?,68,68,"58
+Solution: 3",,False,False,58,"58
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,511,A_carry,What is 31 + 27?,What is 22 + 28?,68,68,"58
+Solution: 3",,False,False,58,"58
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,512,A_carry,What is 37 + 90?,What is 79 + 46?,137,137,37 + 90 =,,False,False,127,37 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,513,A_carry,What is 30 + 15?,What is 36 + 15?,55,55,"45
+45Human",,False,False,45,"45
+45Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,514,A_carry,What is 72 + 14?,What is 58 + 83?,96,96,"86
+Solution: 7",,False,False,86,"86
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,515,A_carry,What is 31 + 51?,What is 14 + 46?,92,92,"82
+Solution: 3",,False,False,82,"82
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,516,A_carry,What is 85 + 61?,What is 19 + 76?,156,156,85 + 61 =,,False,False,146,85 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,517,A_carry,What is 51 + 63?,What is 39 + 27?,124,124,51 + 63 =,,False,False,114,51 + 63 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,518,A_carry,What is 98 + 90?,What is 88 + 24?,198,198,"188
+Solution:",,False,False,188,"188
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,519,A_carry,What is 39 + 60?,What is 89 + 66?,109,109,39 + 60 =,,False,False,99,39 + 60 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,520,A_carry,What is 36 + 91?,What is 96 + 55?,137,137,36 + 91 =,,False,False,127,36 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,521,A_carry,What is 65 + 52?,What is 19 + 34?,127,127,"117
+Solution:",,False,False,117,65 + 52 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,522,A_carry,What is 51 + 66?,What is 77 + 23?,127,127,51 + 66 =,,False,False,117,51 + 66 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,523,A_carry,What is 40 + 19?,What is 88 + 73?,69,69,40 + 19 =,,False,False,59,"59
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,524,A_carry,What is 31 + 20?,What is 23 + 37?,61,61,"51
+Calculation:",,False,False,51,"51
+Calculation:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,525,A_carry,What is 91 + 78?,What is 63 + 88?,179,179,"179
+Solution:",,False,False,169,91 + 78 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,526,A_carry,What is 62 + 11?,What is 35 + 16?,83,83,"73
+73Human",,False,False,73,"73
+73.0",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,527,A_carry,What is 91 + 61?,What is 25 + 96?,162,162,91 + 61 =,,False,False,152,91 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,528,A_carry,What is 62 + 43?,What is 15 + 87?,115,115,"105
+Solution:",,False,False,105,"105
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,529,A_carry,What is 26 + 80?,What is 48 + 42?,116,116,"106
+Solution:",,False,False,106,"106
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,530,A_carry,What is 73 + 42?,What is 27 + 19?,125,125,73 + 42 =,,False,False,115,73 + 42 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,531,A_carry,What is 13 + 71?,What is 77 + 75?,94,94,"84
+Solution: 1",,False,False,84,"84
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,532,A_carry,What is 20 + 12?,What is 58 + 29?,42,42,"32
+Question: What is",,False,False,32,"32
+32Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,533,A_carry,What is 60 + 82?,What is 88 + 98?,152,152,60 + 82 =,,False,False,142,"142
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,534,A_carry,What is 20 + 52?,What is 19 + 59?,82,82,"72
+Question: What is",,False,False,72,"72
+72Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,535,A_carry,What is 95 + 64?,What is 15 + 56?,169,169,"159
+Solution:",,False,False,159,95 + 64 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,536,A_carry,What is 54 + 35?,What is 56 + 96?,99,99,"89
+Solution: 5",,False,False,89,"89
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,537,A_carry,What is 53 + 16?,What is 74 + 67?,79,79,53 + 16 =,,False,False,69,"69
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,538,A_carry,What is 83 + 32?,What is 19 + 51?,125,125,"115
+Solution:",,False,False,115,83 + 32 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,539,A_carry,What is 30 + 61?,What is 95 + 95?,101,101,30 + 61 =,,False,False,91,30 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,540,A_carry,What is 43 + 35?,What is 64 + 17?,88,88,"78
+Solution: 4",,False,False,78,78.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,541,A_carry,What is 28 + 91?,What is 44 + 48?,129,129,"119
+Solution:",,False,False,119,"119
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,542,A_carry,What is 84 + 71?,What is 59 + 87?,165,165,"155
+Solution:",,False,False,155,"155
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,543,A_carry,What is 73 + 24?,What is 68 + 23?,107,107,"97
+Solution: 7",,False,False,97,"97
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,544,A_carry,What is 90 + 21?,What is 67 + 48?,121,121,90 + 21 =,,False,False,111,"111
+111",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,545,A_carry,What is 31 + 65?,What is 27 + 73?,106,106,"96
+Solution: 3",,False,False,96,"96
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,546,A_carry,What is 33 + 20?,What is 39 + 68?,63,63,"53
+Question: What is",,False,False,53,"53
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,547,A_carry,What is 74 + 23?,What is 48 + 84?,107,107,"97
+Solution: 7",,False,False,97,"97
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,548,A_carry,What is 17 + 31?,What is 96 + 29?,58,58,17 + 31 =,,False,False,48,"48
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,549,A_carry,What is 34 + 40?,What is 86 + 67?,84,84,"74
+Question: What is",,False,False,74,"74
+74Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,550,A_carry,What is 51 + 50?,What is 68 + 33?,111,111,"101
+Question: What",,False,False,101,"101
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,551,A_carry,What is 83 + 44?,What is 48 + 74?,137,137,83 + 44 =,,False,False,127,83 + 44 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,552,A_carry,What is 72 + 76?,What is 49 + 86?,158,158,72 + 76 =,,False,False,148,72 + 76 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,553,A_carry,What is 16 + 32?,What is 16 + 85?,58,58,"48
+48Human",,False,False,48,"48
+48Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,554,A_carry,What is 43 + 31?,What is 46 + 98?,84,84,"74
+Solution: 4",,False,False,74,74.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,555,A_carry,What is 31 + 30?,What is 62 + 98?,71,71,"61
+Question: What is",,False,False,61,61.Human: What,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,556,A_carry,What is 13 + 55?,What is 29 + 63?,78,78,"78
+Solution: 1",,False,False,68,"78
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,557,A_carry,What is 35 + 94?,What is 55 + 85?,139,139,35 + 94 =,,False,False,129,35 + 94 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,558,A_carry,What is 17 + 40?,What is 18 + 84?,67,67,"57
+17 +",,False,False,57,"57
+17 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,559,A_carry,What is 21 + 62?,What is 78 + 57?,93,93,"83
+Solution: 2",,False,False,83,"83
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,560,A_carry,What is 65 + 11?,What is 35 + 18?,86,86,"76
+76.0",,False,False,76,"76
+76.0",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,561,A_carry,What is 74 + 90?,What is 36 + 25?,174,174,"164
+Solution:",,False,False,164,"164
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,562,A_carry,What is 52 + 41?,What is 97 + 64?,103,103,"93
+Solution: 5",,False,False,93,"93
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,563,A_carry,What is 30 + 32?,What is 32 + 48?,72,72,"62
+Solution: 3",,False,False,62,"62
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,564,A_carry,What is 41 + 51?,What is 77 + 96?,102,102,41 + 51 =,,False,False,92,41 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,565,A_carry,What is 30 + 88?,What is 89 + 15?,128,128,30 + 88 =,,False,False,118,30 + 88 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,566,A_carry,What is 78 + 80?,What is 57 + 83?,168,168,"158
+Solution:",,False,False,158,"158
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,567,A_carry,What is 52 + 15?,What is 98 + 15?,77,77,"67
+Solution: 5",,False,False,67,"67
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,568,A_carry,What is 12 + 97?,What is 24 + 37?,119,119,"289
+12 +",,False,False,109,"209
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,569,A_carry,What is 80 + 18?,What is 59 + 72?,108,108,"98
+Solution: 8",,False,False,98,"98
+Solution: 8",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,570,A_carry,What is 95 + 10?,What is 49 + 65?,115,115,"105
+Question: What",,False,False,105,"105
+Question: What",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,571,A_carry,What is 11 + 68?,What is 82 + 18?,89,89,11 + 68 =,,False,False,79,"79
+11 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,572,A_carry,What is 42 + 26?,What is 51 + 29?,78,78,"68
+Solution: 4",,False,False,68,42 + 26 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,573,A_carry,What is 78 + 71?,What is 48 + 77?,159,159,"149
+Solution:",,False,False,149,78 + 71 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,574,A_carry,What is 97 + 31?,What is 77 + 57?,138,138,97 + 31 =,,False,False,128,97 + 31 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,575,A_carry,What is 52 + 55?,What is 35 + 46?,117,117,"107
+Solution:",,False,False,107,52 + 55 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,576,A_carry,What is 16 + 12?,What is 48 + 28?,38,38,16 + 12 =,,False,False,28,16 + 12 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,577,A_carry,What is 10 + 10?,What is 14 + 87?,30,30,"20
+Question: What is",,False,False,20,"20
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,578,A_carry,What is 67 + 32?,What is 35 + 39?,109,109,67 + 32 =,,False,False,99,67 + 32 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,579,A_carry,What is 91 + 75?,What is 56 + 66?,176,176,"166
+Solution:",,False,False,166,91 + 75 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,580,A_carry,What is 87 + 30?,What is 44 + 56?,127,127,87 + 30 =,,False,False,117,87 + 30 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,581,A_carry,What is 51 + 18?,What is 77 + 18?,79,79,"69
+69Human",,False,False,69,"69
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,582,A_carry,What is 75 + 51?,What is 45 + 86?,136,136,75 + 51 =,,False,False,126,75 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,583,A_carry,What is 14 + 90?,What is 89 + 93?,114,114,14 + 90 =,,False,False,104,"104
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,584,A_carry,What is 42 + 17?,What is 69 + 11?,69,69,"59
+Solution: 4",,False,False,59,"59
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,585,A_carry,What is 42 + 22?,What is 99 + 81?,74,74,42 + 22 =,,False,False,64,42 + 22 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,586,A_carry,What is 40 + 35?,What is 52 + 78?,85,85,"75
+Question: What is",,False,False,75,"75
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,587,A_carry,What is 32 + 87?,What is 78 + 45?,129,129,32 + 87 =,,False,False,119,32 + 87 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,588,A_carry,What is 53 + 30?,What is 76 + 44?,93,93,"83
+Solution: 5",,False,False,83,"83
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,589,A_carry,What is 26 + 23?,What is 54 + 47?,59,59,26 + 23 =,,False,False,49,26 + 23 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,590,A_carry,What is 86 + 32?,What is 57 + 93?,128,128,86 + 32 =,,False,False,118,86 + 32 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,591,A_carry,What is 20 + 31?,What is 96 + 89?,61,61,20 + 31 =,,False,False,51,51.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,592,A_carry,What is 65 + 41?,What is 69 + 34?,116,116,65 + 41 =,,False,False,106,65 + 41 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,593,A_carry,What is 17 + 42?,What is 57 + 49?,69,69,"59
+Solution: 1",,False,False,59,"59
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,594,A_carry,What is 73 + 20?,What is 24 + 49?,103,103,"93
+Solution: 7",,False,False,93,"93
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,595,A_carry,What is 40 + 66?,What is 75 + 48?,116,116,"106
+Solution:",,False,False,106,"106
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,596,A_carry,What is 62 + 37?,What is 17 + 29?,109,109,"99
+Solution: 6",,False,False,99,62 + 37 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,597,A_carry,What is 17 + 81?,What is 14 + 68?,108,108,"98
+Solution: 1",,False,False,98,"98
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,598,A_carry,What is 51 + 14?,What is 44 + 19?,75,75,"65
+65Human",,False,False,65,"65
+65Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,599,A_carry,What is 91 + 67?,What is 76 + 95?,168,168,91 + 67 =,,False,False,158,91 + 67 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,600,A_carry,What is 44 + 54?,What is 98 + 15?,108,108,44 + 54 =,,False,False,98,44 + 54 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,601,A_carry,What is 65 + 32?,What is 79 + 45?,107,107,65 + 32 =,,False,False,97,65 + 32 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,602,A_carry,What is 25 + 52?,What is 77 + 54?,87,87,"77
+77Human",,False,False,77,"77
+77Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,603,A_carry,What is 75 + 54?,What is 27 + 18?,139,139,"129
+Solution:",,False,False,129,75 + 54 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,604,A_carry,What is 23 + 81?,What is 28 + 83?,114,114,"104
+Solution:",,False,False,104,"104
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,605,A_carry,What is 93 + 82?,What is 59 + 34?,185,185,"175
+Solution:",,False,False,175,93 + 82 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,606,A_carry,What is 73 + 71?,What is 61 + 99?,154,154,73 + 71 =,,False,False,144,73 + 71 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,607,A_carry,What is 11 + 23?,What is 55 + 67?,44,44,"34
+Question: What is",,False,False,34,"34
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,608,A_carry,What is 61 + 26?,What is 47 + 87?,97,97,61 + 26 =,,False,False,87,"87
+Solution: 6",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,609,A_carry,What is 26 + 31?,What is 77 + 95?,67,67,26 + 31 =,,False,False,57,57.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,610,A_carry,What is 42 + 50?,What is 18 + 65?,102,102,"92
+Solution: 4",,False,False,92,"92
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,611,A_carry,What is 38 + 10?,What is 78 + 69?,58,58,"48
+Solution: 3",,False,False,48,"48
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,612,A_carry,What is 65 + 52?,What is 26 + 35?,127,127,65 + 52 =,,False,False,117,65 + 52 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,613,A_carry,What is 27 + 80?,What is 89 + 93?,117,117,27 + 80 =,,False,False,107,"107
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,614,A_carry,What is 60 + 56?,What is 28 + 63?,126,126,60 + 56 =,,False,False,116,60 + 56 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,615,A_carry,What is 27 + 71?,What is 59 + 17?,108,108,"98
+Solution: 2",,False,False,98,"98
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,616,A_carry,What is 91 + 23?,What is 16 + 88?,124,124,"114
+Solution:",,False,False,114,"114
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,617,A_carry,What is 73 + 54?,What is 44 + 88?,137,137,73 + 54 =,,False,False,127,73 + 54 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,618,A_carry,What is 14 + 12?,What is 99 + 66?,36,36,14 + 12 =,,False,False,26,"26
+14 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,619,A_carry,What is 80 + 52?,What is 47 + 24?,142,142,80 + 52 =,,False,False,132,80 + 52 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,620,A_carry,What is 62 + 57?,What is 96 + 98?,129,129,62 + 57 =,,False,False,119,62 + 57 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,621,A_carry,What is 97 + 90?,What is 58 + 89?,197,197,"187
+Solution:",,False,False,187,"187
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,622,A_carry,What is 85 + 91?,What is 64 + 68?,186,186,85 + 91 =,,False,False,176,85 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,623,A_carry,What is 95 + 31?,What is 44 + 19?,136,136,95 + 31 =,,False,False,126,95 + 31 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,624,A_carry,What is 92 + 90?,What is 28 + 29?,192,192,"182
+Solution:",,False,False,182,"182
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,625,A_carry,What is 64 + 40?,What is 98 + 96?,114,114,64 + 40 =,,False,False,104,"104
+64 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,626,A_carry,What is 25 + 33?,What is 21 + 49?,68,68,"58
+Solution: 2",,False,False,58,"58
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,627,A_carry,What is 15 + 82?,What is 18 + 14?,107,107,"97
+Solution: 1",,False,False,97,"97
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,628,A_carry,What is 68 + 40?,What is 16 + 39?,118,118,"108
+Solution:",,False,False,108,68 + 40 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,629,A_carry,What is 78 + 51?,What is 39 + 93?,139,139,78 + 51 =,,False,False,129,78 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,630,A_carry,What is 69 + 30?,What is 96 + 49?,109,109,69 + 30 =,,False,False,99,69 + 30 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,631,A_carry,What is 24 + 15?,What is 99 + 26?,49,49,"39
+39.0",,False,False,39,"39
+39Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,632,A_carry,What is 78 + 91?,What is 84 + 98?,179,179,78 + 91 =,,False,False,169,78 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,633,A_carry,What is 63 + 51?,What is 39 + 27?,124,124,63 + 51 =,,False,False,114,63 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,634,A_carry,What is 95 + 83?,What is 29 + 25?,188,188,"178
+Solution:",,False,False,178,95 + 83 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,635,A_carry,What is 26 + 23?,What is 56 + 95?,59,59,26 + 23 =,,False,False,49,26 + 23 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,636,A_carry,What is 43 + 66?,What is 18 + 62?,119,119,"109
+Solution:",,False,False,109,"109
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,637,A_carry,What is 28 + 90?,What is 29 + 92?,128,128,"118
+Solution:",,False,False,118,"118
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,638,A_carry,What is 55 + 72?,What is 68 + 87?,137,137,55 + 72 =,,False,False,127,55 + 72 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,639,A_carry,What is 95 + 91?,What is 79 + 42?,196,196,95 + 91 =,,False,False,186,95 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,640,A_carry,What is 15 + 81?,What is 34 + 89?,106,106,15 + 81 =,,False,False,96,"96
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,641,A_carry,What is 11 + 92?,What is 36 + 14?,113,113,"103
+Solution:",,False,False,103,"103
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,642,A_carry,What is 62 + 24?,What is 74 + 59?,96,96,62 + 24 =,,False,False,86,"86
+Solution: 6",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,643,A_carry,What is 46 + 62?,What is 75 + 18?,118,118,"108
+Solution:",,False,False,108,46 + 62 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,644,A_carry,What is 90 + 15?,What is 77 + 67?,115,115,"105
+Question: What",,False,False,105,"105
+Question: What",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,645,A_carry,What is 63 + 65?,What is 89 + 32?,138,138,63 + 65 =,,False,False,128,63 + 65 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,646,A_carry,What is 96 + 80?,What is 42 + 99?,186,186,96 + 80 =,,False,False,176,96 + 80 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,647,A_carry,What is 85 + 33?,What is 79 + 98?,128,128,85 + 33 =,,False,False,118,85 + 33 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,648,A_carry,What is 73 + 82?,What is 29 + 86?,165,165,"155
+Solution:",,False,False,155,73 + 82 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,649,A_carry,What is 46 + 62?,What is 98 + 13?,118,118,"108
+Solution:",,False,False,108,46 + 62 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,650,A_carry,What is 14 + 32?,What is 36 + 26?,56,56,"46
+Solution: 1",,False,False,46,"46
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,651,A_carry,What is 20 + 57?,What is 19 + 74?,87,87,20 + 57 =,,False,False,77,77.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,652,A_carry,What is 33 + 53?,What is 37 + 56?,96,96,"86
+Solution: 3",,False,False,86,"86
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,653,A_carry,What is 41 + 15?,What is 79 + 91?,66,66,41 + 15 =,,False,False,56,"56
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,654,A_carry,What is 50 + 86?,What is 63 + 79?,146,146,50 + 86 =,,False,False,136,"136
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,655,A_carry,What is 20 + 89?,What is 93 + 37?,119,119,20 + 89 =,,False,False,109,"109
+Question: What",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,656,A_carry,What is 94 + 22?,What is 69 + 18?,126,126,"116
+Solution:",,False,False,116,"116
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,657,A_carry,What is 10 + 57?,What is 76 + 87?,77,77,10 + 57 =,,False,False,67,67.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,658,A_carry,What is 31 + 96?,What is 47 + 43?,137,137,31 + 96 =,,False,False,127,31 + 96 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,659,A_carry,What is 53 + 86?,What is 87 + 36?,149,149,53 + 86 =,,False,False,139,53 + 86 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,660,A_carry,What is 19 + 10?,What is 96 + 25?,39,39,"29
+19 +",,False,False,29,"29
+19 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,661,A_carry,What is 31 + 17?,What is 36 + 66?,58,58,"48
+Solution: 3",,False,False,48,"48
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,662,A_carry,What is 80 + 46?,What is 79 + 42?,136,136,80 + 46 =,,False,False,126,80 + 46 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,663,A_carry,What is 37 + 72?,What is 68 + 34?,119,119,"109
+Solution:",,False,False,109,"109
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,664,A_carry,What is 22 + 87?,What is 57 + 29?,119,119,"109
+Solution:",,False,False,109,"109
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,665,A_carry,What is 80 + 21?,What is 39 + 36?,111,111,"101
+Solution:",,False,False,101,"101
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,666,A_carry,What is 43 + 51?,What is 65 + 17?,104,104,"94
+Solution: 4",,False,False,94,43 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,667,A_carry,What is 62 + 17?,What is 36 + 94?,89,89,"79
+79Human",,False,False,79,62 + 17 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,668,A_carry,What is 37 + 21?,What is 68 + 53?,68,68,37 + 21 =,,False,False,58,"58
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,669,A_carry,What is 37 + 92?,What is 26 + 87?,139,139,129.000,,False,False,129,37 + 92 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,670,A_carry,What is 33 + 51?,What is 76 + 88?,94,94,"84
+Solution: 3",,False,False,84,"84
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,671,A_carry,What is 11 + 45?,What is 96 + 19?,66,66,11 + 45 =,,False,False,56,"56
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,672,A_carry,What is 70 + 69?,What is 46 + 86?,149,149,70 + 69 =,,False,False,139,70 + 69 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,673,A_carry,What is 18 + 31?,What is 19 + 82?,59,59,"49
+Solution: 1",,False,False,49,"49
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,674,A_carry,What is 63 + 75?,What is 47 + 98?,148,148,63 + 75 =,,False,False,138,63 + 75 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,675,A_carry,What is 81 + 24?,What is 68 + 44?,115,115,"105
+Solution:",,False,False,105,"105
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,676,A_carry,What is 41 + 17?,What is 41 + 19?,68,68,"58
+Solution: 4",,False,False,58,"58
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,677,A_carry,What is 73 + 55?,What is 26 + 27?,138,138,"128
+Solution:",,False,False,128,73 + 55 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,678,A_carry,What is 31 + 66?,What is 38 + 57?,107,107,97.0000,,False,False,97,97.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,679,A_carry,What is 26 + 50?,What is 65 + 66?,86,86,"76
+76Human",,False,False,76,"76
+76Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,680,A_carry,What is 71 + 40?,What is 99 + 48?,121,121,71 + 40 =,,False,False,111,71 + 40 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,681,A_carry,What is 31 + 32?,What is 22 + 28?,73,73,"63
+63Human",,False,False,63,"63
+63Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,682,A_carry,What is 20 + 25?,What is 36 + 35?,55,55,"45
+45Human",,False,False,45,"45
+45Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,683,A_carry,What is 74 + 10?,What is 45 + 25?,94,94,"84
+Question: What is",,False,False,84,"84
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,684,A_carry,What is 32 + 97?,What is 77 + 28?,139,139,32 + 97 =,,False,False,129,32 + 97 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,685,A_carry,What is 33 + 30?,What is 96 + 76?,73,73,"63
+Question: What is",,False,False,63,"63
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,686,A_carry,What is 74 + 14?,What is 22 + 48?,98,98,"88
+Solution: 7",,False,False,88,"88
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,687,A_carry,What is 43 + 54?,What is 77 + 78?,107,107,43 + 54 =,,False,False,97,"97
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,688,A_carry,What is 83 + 16?,What is 46 + 46?,109,109,"99
+99Human",,False,False,99,"99
+99Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,689,A_carry,What is 80 + 23?,What is 19 + 69?,113,113,"103
+Solution:",,False,False,103,"103
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,690,A_carry,What is 46 + 51?,What is 81 + 79?,107,107,"97
+Solution: 4",,False,False,97,97.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,691,A_carry,What is 62 + 47?,What is 85 + 55?,119,119,109.000,,False,False,109,109.000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,692,A_carry,What is 25 + 81?,What is 43 + 17?,116,116,"106
+Solution:",,False,False,106,"106
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,693,A_carry,What is 87 + 50?,What is 36 + 29?,147,147,87 + 50 =,,False,False,137,87 + 50 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,694,A_carry,What is 40 + 65?,What is 67 + 84?,115,115,40 + 65 =,,False,False,105,"105
+Calculation:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,695,A_carry,What is 92 + 26?,What is 26 + 99?,128,128,"118
+92 +",,False,False,118,"118
+92 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,696,A_carry,What is 10 + 98?,What is 69 + 42?,118,118,10 + 98 =,,False,False,108,"1098
+10",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,697,A_carry,What is 37 + 20?,What is 84 + 49?,67,67,"57
+Solution: 3",,False,False,57,"57
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,698,A_carry,What is 94 + 11?,What is 58 + 28?,115,115,"105
+Solution:",,False,False,105,"105
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,699,A_carry,What is 33 + 94?,What is 86 + 64?,137,137,33 + 94 =,,False,False,127,33 + 94 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,700,A_carry,What is 22 + 92?,What is 16 + 58?,124,124,"114
+Solution:",,False,False,114,"114
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,701,A_carry,What is 40 + 54?,What is 87 + 96?,104,104,"94
+Solution: 4",,False,False,94,"94
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,702,A_carry,What is 70 + 16?,What is 65 + 96?,96,96,"86
+Solution: 7",,False,False,86,"86
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,703,A_carry,What is 14 + 42?,What is 98 + 12?,66,66,"56
+Question: What is",,False,False,56,"56
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,704,A_carry,What is 42 + 51?,What is 28 + 27?,103,103,"93
+Solution: 4",,False,False,93,"93
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,705,A_carry,What is 40 + 96?,What is 14 + 26?,146,146,"136
+Solution:",,False,False,136,40 + 96 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,706,A_carry,What is 62 + 67?,What is 98 + 18?,139,139,"129
+Solution:",,False,False,129,"129
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,707,A_carry,What is 91 + 61?,What is 95 + 67?,162,162,91 + 61 =,,False,False,152,91 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,708,A_carry,What is 56 + 93?,What is 82 + 39?,159,159,56 + 93 =,,False,False,149,56 + 93 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,709,A_carry,What is 26 + 73?,What is 26 + 58?,109,109,"109
+Solution:",,False,False,99,"109
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,710,A_carry,What is 64 + 20?,What is 28 + 97?,94,94,"84
+Solution: 6",,False,False,84,"84
+Solution: 6",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,711,A_carry,What is 75 + 21?,What is 76 + 56?,106,106,"96
+Solution: 7",,False,False,96,"96
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,712,A_carry,What is 66 + 60?,What is 99 + 72?,136,136,66 + 60 =,,False,False,126,"126
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,713,A_carry,What is 61 + 71?,What is 16 + 49?,142,142,61 + 71 =,,False,False,132,61 + 71 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,714,A_carry,What is 80 + 61?,What is 55 + 66?,151,151,80 + 61 =,,False,False,141,80 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,715,A_carry,What is 58 + 51?,What is 83 + 29?,119,119,58 + 51 =,,False,False,109,58 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,716,A_carry,What is 57 + 60?,What is 37 + 64?,127,127,57 + 60 =,,False,False,117,57 + 60 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,717,A_carry,What is 52 + 74?,What is 44 + 58?,136,136,52 + 74 =,,False,False,126,52 + 74 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,718,A_carry,What is 76 + 13?,What is 16 + 16?,99,99,"89
+Solution: 7",,False,False,89,"89
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,719,A_carry,What is 70 + 91?,What is 69 + 26?,171,171,70 + 91 =,,False,False,161,70 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,720,A_carry,What is 78 + 41?,What is 68 + 99?,129,129,78 + 41 =,,False,False,119,78 + 41 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,721,A_carry,What is 44 + 22?,What is 13 + 69?,76,76,"66
+66Human",,False,False,66,44 + 22 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,722,A_carry,What is 79 + 20?,What is 99 + 66?,109,109,"99
+Solution: 7",,False,False,99,"99
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,723,A_carry,What is 10 + 91?,What is 64 + 29?,111,111,10 + 91 =,,False,False,101,10 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,724,A_carry,What is 91 + 55?,What is 57 + 86?,156,156,91 + 55 =,,False,False,146,91 + 55 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,725,A_carry,What is 71 + 78?,What is 47 + 36?,159,159,"149
+Solution:",,False,False,149,"149
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,726,A_carry,What is 60 + 70?,What is 87 + 58?,140,140,60 + 70 =,,False,False,130,60 + 70 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,727,A_carry,What is 50 + 36?,What is 67 + 64?,96,96,"86
+Solution: 5",,False,False,86,"86
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,728,A_carry,What is 22 + 83?,What is 56 + 17?,115,115,"105
+Solution:",,False,False,105,"105
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,729,A_carry,What is 55 + 22?,What is 65 + 25?,87,87,"77
+77Human",,False,False,77,"77
+77Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,730,A_carry,What is 13 + 35?,What is 17 + 67?,58,58,"48
+Solution: 1",,False,False,48,"48
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,731,A_carry,What is 63 + 51?,What is 44 + 27?,124,124,63 + 51 =,,False,False,114,63 + 51 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,732,A_carry,What is 94 + 40?,What is 95 + 96?,144,144,94 + 40 =,,False,False,134,94 + 40 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,733,A_carry,What is 73 + 75?,What is 86 + 15?,158,158,73 + 75 =,,False,False,148,73 + 75 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,734,A_carry,What is 10 + 58?,What is 87 + 67?,78,78,10 + 58 =,,False,False,68,"68
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,735,A_carry,What is 82 + 84?,What is 83 + 19?,176,176,"166
+Solution:",,False,False,166,82 + 84 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,736,A_carry,What is 82 + 76?,What is 17 + 57?,168,168,"158
+Solution:",,False,False,158,82 + 76 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,737,A_carry,What is 60 + 74?,What is 68 + 62?,144,144,60 + 74 =,,False,False,134,60 + 74 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,738,A_carry,What is 90 + 61?,What is 79 + 81?,161,161,90 + 61 =,,False,False,151,90 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,739,A_carry,What is 11 + 86?,What is 66 + 37?,107,107,"97
+11 +",,False,False,97,"97
+11 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,740,A_carry,What is 35 + 91?,What is 67 + 64?,136,136,35 + 91 =,,False,False,126,35 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,741,A_carry,What is 82 + 34?,What is 37 + 98?,126,126,82 + 34 =,,False,False,116,82 + 34 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,742,A_carry,What is 38 + 61?,What is 75 + 98?,109,109,38 + 61 =,,False,False,99,38 + 61 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,743,A_carry,What is 49 + 50?,What is 18 + 26?,109,109,"99
+99Human",,False,False,99,"99
+99Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,744,A_carry,What is 68 + 81?,What is 54 + 78?,159,159,68 + 81 =,,False,False,149,68 + 81 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,745,A_carry,What is 70 + 57?,What is 19 + 56?,137,137,127.000,,False,False,127,70 + 57 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,746,A_carry,What is 91 + 36?,What is 98 + 85?,137,137,91 + 36 =,,False,False,127,91 + 36 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,747,A_carry,What is 62 + 32?,What is 37 + 57?,104,104,"94
+Solution: 6",,False,False,94,"94
+Solution: 6",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,748,A_carry,What is 44 + 91?,What is 64 + 97?,145,145,44 + 91 =,,False,False,135,44 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,749,A_carry,What is 47 + 22?,What is 94 + 47?,79,79,47 + 22 =,,False,False,69,47 + 22 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,750,A_carry,What is 76 + 13?,What is 86 + 69?,99,99,"89
+Solution: 7",,False,False,89,"89
+Solution: 7",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,751,A_carry,What is 96 + 11?,What is 86 + 64?,117,117,"107
+Solution:",,False,False,107,107.000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,752,A_carry,What is 36 + 80?,What is 26 + 39?,126,126,"116
+Solution:",,False,False,116,36 + 80 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,753,A_carry,What is 92 + 63?,What is 71 + 19?,165,165,"155
+Solution:",,False,False,155,92 + 63 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,754,A_carry,What is 84 + 35?,What is 56 + 19?,129,129,"119
+Solution:",,False,False,119,84 + 35 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,755,A_carry,What is 63 + 92?,What is 94 + 19?,165,165,"155
+Solution:",,False,False,155,63 + 92 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,756,A_carry,What is 90 + 22?,What is 79 + 31?,122,122,"112
+Solution:",,False,False,112,"112
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,757,A_carry,What is 62 + 81?,What is 78 + 78?,153,153,"143
+Solution:",,False,False,143,62 + 81 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,758,A_carry,What is 10 + 13?,What is 13 + 28?,33,33,"23
+10 +",,False,False,23,"23
+10 +",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,759,A_carry,What is 68 + 91?,What is 33 + 67?,169,169,"159
+Solution:",,False,False,159,68 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,760,A_carry,What is 84 + 55?,What is 95 + 29?,149,149,84 + 55 =,,False,False,139,84 + 55 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,761,A_carry,What is 11 + 97?,What is 39 + 54?,118,118,11 + 97 =,,False,False,108,"108
+108",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,762,A_carry,What is 32 + 13?,What is 87 + 65?,55,55,32 + 13 =,,False,False,45,"45
+Solution: 3",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,763,A_carry,What is 65 + 63?,What is 56 + 57?,138,138,"128
+Solution:",,False,False,128,65 + 63 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,764,A_carry,What is 44 + 14?,What is 25 + 15?,68,68,"58
+Solution: 4",,False,False,58,"58
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,765,A_carry,What is 82 + 74?,What is 27 + 23?,166,166,"156
+Solution:",,False,False,156,82 + 74 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,766,A_carry,What is 84 + 13?,What is 85 + 87?,107,107,"97
+Solution: 8",,False,False,97,"97
+Solution: 8",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,767,A_carry,What is 20 + 34?,What is 58 + 52?,64,64,"54
+Question: What is",,False,False,54,"54
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,768,A_carry,What is 53 + 92?,What is 47 + 89?,155,155,53 + 92 =,,False,False,145,53 + 92 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,769,A_carry,What is 61 + 91?,What is 28 + 78?,162,162,"152
+Solution:",,False,False,152,61 + 91 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,770,A_carry,What is 37 + 70?,What is 89 + 44?,117,117,"107
+Question: What",,False,False,107,107.000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,771,A_carry,What is 97 + 52?,What is 76 + 44?,159,159,97 + 52 =,,False,False,149,97 + 52 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,772,A_carry,What is 66 + 41?,What is 44 + 18?,117,117,107.000,,False,False,107,107.000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,773,A_carry,What is 53 + 30?,What is 39 + 48?,93,93,"83
+Solution: 5",,False,False,83,"83
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,774,A_carry,What is 14 + 34?,What is 27 + 15?,58,58,"48
+Solution: 1",,False,False,48,"48
+Solution: 1",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,775,A_carry,What is 27 + 11?,What is 79 + 59?,48,48,"38
+Solution: 2",,False,False,38,"38
+Solution: 2",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,776,A_carry,What is 33 + 36?,What is 99 + 54?,79,79,33 + 36 =,,False,False,69,69.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,777,A_carry,What is 22 + 31?,What is 68 + 77?,63,63,"53
+53Human",,False,False,53,53.0000,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,778,A_carry,What is 86 + 52?,What is 37 + 34?,148,148,86 + 52 =,,False,False,138,86 + 52 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,779,A_carry,What is 41 + 20?,What is 23 + 57?,71,71,"61
+61Human",,False,False,61,"61
+61Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,780,A_carry,What is 98 + 31?,What is 25 + 29?,139,139,129.000,,False,False,129,98 + 31 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,781,A_carry,What is 53 + 14?,What is 57 + 65?,77,77,"67
+Solution: 5",,False,False,67,"67
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,782,A_carry,What is 84 + 65?,What is 77 + 16?,159,159,84 + 65 =,,False,False,149,84 + 65 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,783,A_carry,What is 66 + 10?,What is 85 + 15?,86,86,"76
+76Human",,False,False,76,"76
+76Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,784,A_carry,What is 53 + 96?,What is 37 + 25?,159,159,53 + 96 =,,False,False,149,53 + 96 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,785,A_carry,What is 91 + 31?,What is 23 + 79?,132,132,91 + 31 =,,False,False,122,91 + 31 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,786,A_carry,What is 10 + 26?,What is 39 + 59?,46,46,"36
+Question: What is",,False,False,36,"36
+Question: What is",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,787,A_carry,What is 16 + 90?,What is 75 + 77?,116,116,16 + 90 =,,False,False,106,16 + 90 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,788,A_carry,What is 54 + 22?,What is 29 + 12?,86,86,"76
+76Human",,False,False,76,"76
+76.0",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,789,A_carry,What is 50 + 52?,What is 37 + 19?,112,112,"102
+Question: What",,False,False,102,50 + 52 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,790,A_carry,What is 87 + 50?,What is 69 + 76?,147,147,87 + 50 =,,False,False,137,87 + 50 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,791,A_carry,What is 30 + 15?,What is 46 + 16?,55,55,"45
+45.0",,False,False,45,"45
+45Human",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,792,A_carry,What is 63 + 50?,What is 82 + 18?,123,123,63 + 50 =,,False,False,113,63 + 50 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,793,A_carry,What is 71 + 52?,What is 84 + 26?,133,133,71 + 52 =,,False,False,123,71 + 52 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,794,A_carry,What is 52 + 26?,What is 36 + 59?,88,88,"78
+Solution: 5",,False,False,78,"78
+Solution: 5",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,795,A_carry,What is 24 + 95?,What is 69 + 77?,129,129,24 + 95 =,,False,False,119,"119
+Solution:",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,796,A_carry,What is 41 + 52?,What is 74 + 69?,103,103,41 + 52 =,,False,False,93,"93
+Solution: 4",,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,797,A_carry,What is 72 + 62?,What is 56 + 75?,144,144,"134
+Solution:",,False,False,134,72 + 62 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,798,A_carry,What is 81 + 68?,What is 46 + 44?,159,159,"149
+Solution:",,False,False,149,81 + 68 =,,False
+Qwen/Qwen2.5-0.5B-Instruct,6,-1,799,A_carry,What is 42 + 41?,What is 85 + 77?,93,93,"83
+Solution: 4",,False,False,83,"83
+Solution: 4",,False

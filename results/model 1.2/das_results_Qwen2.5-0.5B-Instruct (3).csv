@@ -1,0 +1,2 @@
+model,high_level_model,layer,pos,test_iia,test_iia_correct,test_baseline_base_exact_accuracy,test_intervened_counterfactual_exact_accuracy,test_intervened_counterfactual_correct,test_examples,selected_by_validation_iia
+Qwen/Qwen2.5-0.5B-Instruct,A_carry,6,-1,0.0,0,0.0,0.0,0,200,0.0
